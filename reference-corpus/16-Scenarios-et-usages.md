@@ -56,3 +56,7 @@ Voir [Utilités et patterns de workflow](26-Utilites-et-workflows.md).
 
 - [Koali Scenario Mosaic](https://koaliscenariomosaic.netlify.app/en/uses/)
 - [Koali Scenario Mosaic — dépôt](https://github.com/Rejean-McCormick/Koali-Scenario-Mosaic)
+
+## Observer les parcours dans le graphe
+
+La [vue kOA Graph](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) permet de suivre cinq lignes focalisées, puis de révéler les branches et leurs preuves. Les trois parcours principaux proviennent de la publication documentaire; les affichages additionnels [Koali → UCKK](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=koali#cartographie) et [eKole → revue](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie) sont des chemins de navigation supplémentaires, pas des affirmations de qualification runtime.

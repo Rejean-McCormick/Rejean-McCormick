@@ -40,3 +40,17 @@ Lorsqu’une page de ce wiki, une vue du Kristal et un document de statut couran
 4. ce wiki sert à expliquer ces relations de façon stable.
 
 Un scénario `COMPOSED · runtime UNVERIFIED` reste une composition architecturale, pas une preuve de déploiement.
+
+## Observation documentaire — 2026-11-02
+
+La [page publique GitHub Audit](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps) réunit les fiches et les liens de documentation. Le [graphe interactif](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) propose cinq parcours de lecture (les trois parcours archivés du registre et les chemins additionnels Koali/eKole actuellement visibles côté interface). Les [publications datées](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/) conservent la provenance documentaire sans remplacer l’autorité des dépôts propriétaires.
+
+Une campagne historique portant sur 49 dépôts et une liste documentaire plus étendue ne sont pas contradictoires : ce sont des **périmètres et dates différents**, pas un jugement sur l’appartenance des applications. Les chemins additionnels et les liens documentés ne sont pas une qualification globale des intégrations.
+
+### Liens vivants supplémentaires
+
+- [Audit des applications](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps) — registre de présentation et documentation.
+- [kOA Graph — cinq parcours visibles](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) — interfaces et statuts des liens.
+- [Historique des campagnes](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#historique-campagnes) — état de preuve à une date donnée.
+- [Publications figées](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/) — archivage documentaire approuvé.
+- [GitHub Audit — source](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) — mécanisme de collecte et de publication.

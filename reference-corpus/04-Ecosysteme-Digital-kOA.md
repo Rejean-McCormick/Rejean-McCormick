@@ -79,3 +79,17 @@ Voir aussi : [Modèle d’autorité et frontières](05-Modele-autorite-et-fronti
 - [Kristal Framework](https://github.com/Rejean-McCormick/Kristal-Framework)
 - [Interaction Kernel](https://github.com/Rejean-McCormick/Interaction-Kernel)
 - [SemantiK Architect](https://github.com/Rejean-McCormick/SemantiK-Architect)
+
+## Observation documentaire — 2026-11-02
+
+La [page publique GitHub Audit](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps) réunit les fiches et les liens de documentation. Le [graphe interactif](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) propose cinq parcours de lecture (les trois parcours archivés du registre et les chemins additionnels Koali/eKole actuellement visibles côté interface). Les [publications datées](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/) conservent la provenance documentaire sans remplacer l’autorité des dépôts propriétaires.
+
+Une campagne historique portant sur 49 dépôts et une liste documentaire plus étendue ne sont pas contradictoires : ce sont des **périmètres et dates différents**, pas un jugement sur l’appartenance des applications. Les chemins additionnels et les liens documentés ne sont pas une qualification globale des intégrations.
+
+### Composants désormais référencés dans la carte publique
+
+- [eKole](https://github.com/Rejean-McCormick/Ekole) : moteur neutre d’apprentissage, contenu distinct et revue enseignante; [parcours eKole](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie). Les compositions [Kontexte](https://github.com/Rejean-McCormick/Kontexte), [Kompose](https://github.com/Rejean-McCormick/Kompose), [Akor](https://github.com/Rejean-McCormick/Akor) et Orgo restent sous leurs propres responsabilités.
+- [Koali / UCKK](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=koali#cartographie) : vue de composition et frontière de publication explicite; UCKK ne devient pas une base partagée avec la Médiathèque kOA.
+- [Kompiler](https://github.com/Rejean-McCormick/Kompiler) : Context Packs en lecture, sans nouvelle autorité sur Kristal; [Spek](https://github.com/Rejean-McCormick/Spek) : composition éditoriale, indépendante des réalisations SemantiK.
+- [Kolor](https://github.com/Rejean-McCormick/Kolor) et [Karacter](https://github.com/Rejean-McCormick/Karacter) : outils créatifs publics, à distinguer des diagnostics et des garanties runtime.
+- [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque), [Kristal-Authoring-Kit](https://github.com/Rejean-McCormick/Kristal-Authoring-Kit) et [KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) : dépôts publics identifiables dont les responsabilités sont séparées.

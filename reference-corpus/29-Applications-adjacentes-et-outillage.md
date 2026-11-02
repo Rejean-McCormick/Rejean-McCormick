@@ -77,3 +77,11 @@ Ces systèmes peuvent être :
 - **research_adjacent**.
 
 Leur relation avec kOA doit être exprimée par des capacités, contrats et handoffs concrets plutôt que par une appartenance implicite.
+
+## Nouveaux liens vérifiés — 2026-11-02
+
+Les dépôts publics [Kolor](https://github.com/Rejean-McCormick/Kolor) et [Karacter](https://github.com/Rejean-McCormick/Karacter) fournissent respectivement la colorisation de personnages et la conception de profils/scénarios; leur présence est vérifiée, mais leur connexion runtime à d’autres systèmes ne doit pas être inférée.
+
+Les dépôts [Kontexte](https://github.com/Rejean-McCormick/Kontexte), [Kompose](https://github.com/Rejean-McCormick/Kompose) et [Akor](https://github.com/Rejean-McCormick/Akor) documentent des rôles autour de l’apprentissage eKole et des missions collaboratives. [Kompiler](https://github.com/Rejean-McCormick/Kompiler) et [Spek](https://github.com/Rejean-McCormick/Spek) possèdent aussi des remotes publics désormais identifiables. Leurs périmètres ne sont pas automatiquement des dépendances obligatoires de tous les parcours.
+
+Voir la [liste documentaire de l’audit](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps) et le [graphe](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) pour ouvrir chaque relation et sa provenance.

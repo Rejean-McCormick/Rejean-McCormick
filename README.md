@@ -12,10 +12,30 @@ This repository is a navigation map of the **kOA ecosystem**. It is intentionall
 - **Public coordination:** [konnaxion.com](https://konnaxion.com)
 - **Learning / diffusion:** [uckk.org](https://uckk.org)
 - **Scenario map:** [Koali Scenario Mosaic](https://koaliscenariomosaic.netlify.app/en/uses/)
+- **Public engineering audit / application directory:** [kOA GitHub Audit](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps)
+- **kOA Graph — five focused paths:** [Open graph](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie)
+- **Frozen documentary publications:** [Releases](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/)
+- **Audit source and evidence collection:** [GitHub Audit repository](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)
 
 > **Map rule:** repository presence does not automatically imply architectural authority, runtime activation, or membership in the kOA Digital Ecosystem. Support, research, content, diagnostics and external dependencies remain explicitly separated.
 
 ---
+
+## Engineering audit, documentation and focused graph
+
+The [kOA GitHub Audit](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps) is the **public evidence and documentation directory**, not a replacement for the implementation authorities of each application. The [Graph](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) lets visitors follow one interaction and expand its adjacent systems, contracts and status-limited evidence. [Frozen releases](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/) preserve dated documents; the [Audit source repository](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) defines the collection/publishing process.
+
+**Five navigation paths in the dashboard:**
+
+- [Decision → Work → Return](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=decision#cartographie)
+- [Sources → Kristal → Reading](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=knowledge#cartographie)
+- [Knowledge → Publication](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=publication#cartographie)
+- [Koali → Ecosystem → UCKK](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=koali#cartographie)
+- [eKole → Learning → Review](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie)
+
+The decision, source/knowledge and editorial paths are supplied by the pinned architectural registry. **Koali and eKole are currently displayed as additional graph paths** until collected in that same frozen source registry. A displayed relationship or candidate integration is not a blanket runtime qualification.
+
+The audit's latest documentary application listing and an earlier **49-repository campaign** have different scopes. A dated 49-repository campaign remains 49 even when the directory contains more applications; neither the campaign nor its count alone defines ecosystem membership or technical maturity.
 
 ## Ecosystem at a glance
 
@@ -46,6 +66,12 @@ flowchart TD
     KRISTAL --> KOL["Kollection / Reference / EncyKlopedia"]
     KRISTAL --> KONS["Konstellation / Kompiler"]
     UCKK --> MED["Médiathèque / Moodle / publishing"]
+    DIGITAL --> EKOLE["eKole · learning engine"]
+    EKOLE --> EDU["Kontexte · Kompose · Akor"]
+    DIGITAL --> ARTS["Kolor · Karacter · creative tools"]
+    DIGITAL --> SPEK["Spek · semantic publishing"]
+    DIGITAL --> KOMP["Kompiler · context packs"]
+    DIGITAL -.->|evidence / graph| AUDIT["kOA GitHub Audit · public read-only observatory"]
 ```
 
 ---
@@ -59,6 +85,7 @@ flowchart TD
 | **Interaction Kernel** | Distributed interoperability: commands, queries, events, receipts, artifacts and reconciliation | [Interaction-Kernel](https://github.com/Rejean-McCormick/Interaction-Kernel) |
 | **Konfid** | Security/control-plane functions | [Konfid](https://github.com/Rejean-McCormick/Konfid) |
 | **Konductor** | Orchestration / development tooling | [Konductor](https://github.com/Rejean-McCormick/Konductor) |
+| **kOA GitHub Audit / Graph** | Evidence-aware application directory, frozen documentation and focused-path visualizations; no authority over application state | [GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) · [Public graph](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) |
 
 ## Civic coordination and execution
 
@@ -80,13 +107,18 @@ flowchart TD
 | **Omni-Wiki** | Wiki / knowledge presentation experiments | [Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) |
 | **SemantiK Architect** | Structured multilingual generation and language engineering | [SemantiK-Architect](https://github.com/Rejean-McCormick/SemantiK-Architect) · [SemantiK_Runtime_Orchestrator](https://github.com/Rejean-McCormick/SemantiK_Runtime_Orchestrator) · [LevelUpDiag_SemantiK_Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) |
 | **SenTient** | Semantic interpretation and relation resolution | [SenTient](https://github.com/Rejean-McCormick/SenTient) |
+| **Kompiler** | Read-only, provenance-preserving Context Packs from bounded Kristal queries; not a semantic truth authority | [Kompiler](https://github.com/Rejean-McCormick/Kompiler) |
+| **Spek** | Structured multilingual publication composition with independent/manual inputs and optional semantic connectors | [Spek](https://github.com/Rejean-McCormick/Spek) |
+| **Kristal Authoring / Diagnostics** | Authoring and independent conformance checks, separate from canonical knowledge and deployment authority | [Kristal-Authoring-Kit](https://github.com/Rejean-McCormick/Kristal-Authoring-Kit) · [KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) |
 
 ## Learning, media and public diffusion
 
 | System | Function | Repositories / surfaces |
 |---|---|---|
 | **UCKK** | Learning, challenges, assemblies, archives, reporting and public diffusion | [UCKK](https://github.com/Rejean-McCormick/UCKK) · [UCKK-Assets](https://github.com/Rejean-McCormick/UCKK-Assets) · [UCKK-Ops-Console](https://github.com/Rejean-McCormick/UCKK-Ops-Console) · [uckk.org](https://uckk.org) |
-| **Médiathèque kOA** | Media/document curation, publication and content delivery | Current local implementations are tracked in the Kristal repository registry; public remote not yet indexed for the active implementation. |
+| **Médiathèque kOA** | Source records, snapshots, representations, provenance, access controls and instance-separated content; not the Kristal identity authority | [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque) |
+| **eKole** | Neutral educational engine; content sources and teacher review remain separate from its runtime | [Ekole](https://github.com/Rejean-McCormick/Ekole) · [Focused eKole path](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie) |
+| **Learning compositions** | Culturally localized challenges, adaptive experiences and shared missions; ownership and E2E readiness remain specific to each system | [Kontexte](https://github.com/Rejean-McCormick/Kontexte) · [Kompose](https://github.com/Rejean-McCormick/Kompose) · [Akor](https://github.com/Rejean-McCormick/Akor) |
 
 ## Narrative, culture and communication
 
@@ -94,6 +126,13 @@ flowchart TD
 |---|---|---|
 | **King Klown** | Narrative / cultural mobilisation; not an implementation authority | [King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) · [HELLO-WORLD-Autopsie-d-un-Clown-Royal](https://github.com/Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal) · [Omni-Wiki-Rejean-King-Klown](https://github.com/Rejean-McCormick/Omni-Wiki-Rejean-King-Klown) |
 | **Books / documentary corpus** | Long-form research and narrative material | [Book-Civilizational-Coherence](https://github.com/Rejean-McCormick/Book-Civilizational-Coherence) · [Book-Colin-Row](https://github.com/Rejean-McCormick/Book-Colin-Row) |
+
+## Creative and character tooling
+
+| System | Function | Repositories |
+|---|---|---|
+| **Kolor** | Bilingual coloring/pose studio and character artwork export; application link does not imply qualification by the audit | [Kolor](https://github.com/Rejean-McCormick/Kolor) |
+| **Karacter** | Character/personality design and locally saved profiles for scenarios and creative works | [Karacter](https://github.com/Rejean-McCormick/Karacter) |
 
 ## Physical infrastructure and deployment research
 
@@ -151,6 +190,7 @@ This is the linked public repository inventory currently recorded by the ecosyst
 | [Book-Civilizational-Coherence](https://github.com/Rejean-McCormick/Book-Civilizational-Coherence) | kOA mapped | research book specification |
 | [Book-Colin-Row](https://github.com/Rejean-McCormick/Book-Colin-Row) | kOA mapped | narrative book repository |
 | [EncyKlopedia](https://github.com/Rejean-McCormick/EncyKlopedia) | kOA mapped | primary |
+| [Ekole](https://github.com/Rejean-McCormick/Ekole) | learning application | neutral learning engine and teacher review |
 | [Freeze-Vote-Rebuild-Operational-Peace-Framework](https://github.com/Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework) | kOA mapped | peace framework |
 | [Grammatical-Framework-audit](https://github.com/Rejean-McCormick/Grammatical-Framework-audit) | kOA mapped | repository |
 | [Grammatical_Framework-Albanian](https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian) | language support | language resource |
@@ -158,7 +198,9 @@ This is the linked public repository inventory currently recorded by the ecosyst
 | [HomePage-initkoa.org](https://github.com/Rejean-McCormick/HomePage-initkoa.org) | kOA mapped | repository |
 | [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) | kOA mapped | repository |
 | [interaction_kernel](https://github.com/Rejean-McCormick/Interaction-Kernel) | kOA mapped | primary reference implementation |
+| [Karacter](https://github.com/Rejean-McCormick/Karacter) | creative application | character and personality designer |
 | [King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) | kOA mapped | narrative canon |
+| [Kolor](https://github.com/Rejean-McCormick/Kolor) | creative application | bilingual coloring and character-art tool |
 | [koa-linux](https://github.com/Rejean-McCormick/kOA-Linux-Koali) | kOA mapped | primary platform |
 | [kOA_Digital_Ecosystem](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem) | kOA mapped | canonical system map |
 | [Koali-Control-Panel](https://github.com/Rejean-McCormick/Koali-Control-Panel) | kOA mapped | development orchestration |
@@ -172,8 +214,14 @@ This is the linked public repository inventory currently recorded by the ecosyst
 | [Konnaxion-SecurityDiag](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag) | kOA mapped | repository |
 | [Konnaxion_Capsule_Manager](https://github.com/Rejean-McCormick/Konnaxion-Capsule-Manager) | kOA mapped | deployment lifecycle manager |
 | [Konnaxion_Worlds](https://github.com/Rejean-McCormick/Konnaxion-Worlds) | kOA mapped | world control plane |
+| [Kompiler](https://github.com/Rejean-McCormick/Kompiler) | kOA mapped | read-only Kristal context compiler |
+| [Kompose](https://github.com/Rejean-McCormick/Kompose) | learning composition | interactive educational experience orchestration |
+| [Kontexte](https://github.com/Rejean-McCormick/Kontexte) | learning composition | role-based and localized learning content |
+| [Akor](https://github.com/Rejean-McCormick/Akor) | learning composition | collaborative learning missions |
 | [Konstellation](https://github.com/Rejean-McCormick/Konstellation) | kOA mapped | primary 1 0 rc |
 | [Kristal-Farms](https://github.com/Rejean-McCormick/Kristal-Farms) | kOA mapped | primary |
+| [Kristal-Authoring-Kit](https://github.com/Rejean-McCormick/Kristal-Authoring-Kit) | kOA mapped | authoring and local validation |
+| [KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) | kOA mapped | independent Kristal diagnostics |
 | [Kristal-Framework](https://github.com/Rejean-McCormick/Kristal-Framework) | kOA mapped | repository |
 | [Kristal-Kollection](https://github.com/Rejean-McCormick/Kristal-Kollection) | kOA mapped | collection |
 | [Kristal-Reference](https://github.com/Rejean-McCormick/Kristal-Reference) | kOA mapped | repository |
@@ -181,6 +229,7 @@ This is the linked public repository inventory currently recorded by the ecosyst
 | [LevelUpDiag-Kristal](https://github.com/Rejean-McCormick/LevelUpDiag-Kristal) | kOA mapped | repository |
 | [LevelUpDiag-Orgo](https://github.com/Rejean-McCormick/LevelUpDiag-Orgo) | kOA mapped | orgo qualification |
 | [LevelUpDiag_SemantiK_Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) | kOA mapped | semantik qualification |
+| [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque) | kOA mapped | source and media preservation engine |
 | [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | kOA mapped | repository |
 | [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | kOA mapped | repository |
 | [Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) | kOA mapped | repository |
@@ -193,6 +242,8 @@ This is the linked public repository inventory currently recorded by the ecosyst
 | [Power-Dynamics](https://github.com/Rejean-McCormick/Power-Dynamics) | research | analytical framework |
 | [Projet-ORPHEE-Walk-Straight](https://github.com/Rejean-McCormick/Projet-ORPHEE-Walk-Straight) | research | applied learning program |
 | [Science-Silk-Road-Koali](https://github.com/Rejean-McCormick/Science-Silk-Road-Koali) | research | research dossier |
+| [Spek](https://github.com/Rejean-McCormick/Spek) | publication | multilingual semantic publishing engine |
+| [kOA-Digital-Ecosystem-GitHub-Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) | documentary observatory | public applications, graph and dated releases |
 | [SemantiK_Architect](https://github.com/Rejean-McCormick/SemantiK-Architect) | kOA mapped | primary |
 | [SemantiK_Runtime_Orchestrator](https://github.com/Rejean-McCormick/SemantiK_Runtime_Orchestrator) | kOA mapped | runtime release orchestrator |
 | [SenTient](https://github.com/Rejean-McCormick/SenTient) | kOA mapped | semantic resolution |
@@ -205,7 +256,7 @@ This is the linked public repository inventory currently recorded by the ecosyst
 
 ## Current implementations without an indexed public remote
 
-These are present in the current local repository/workspace evidence, but the Kristal registry does not currently contain a verified public Git URL for them. They are listed here without inventing links.
+These entries have unresolved **specific local-to-public repository mappings in the older registry snapshot**. Where an independently verified public repository exists (for example, Mediatheque, Kompiler and KristalDiag), it is linked in the tables above. Do not infer that similar local folders represent exactly the same implementation or version.
 
 | Repository / project root | Boundary | Role |
 |---|---|---|
@@ -220,17 +271,14 @@ These are present in the current local repository/workspace evidence, but the Kr
 | `International-Strategy` | kOA support | international strategy repository |
 | `Kamel` | kOA mapped | primary |
 | `KeyFlow(formulaires)` | kOA mapped | forms intake |
-| `Kompiler` | kOA mapped | context compiler |
 | `Konnaxion-Universe-Worlds-Manager` | kOA mapped | world seed manager |
 | `KonnaxionDiag` | kOA mapped | consolidated assurance suite |
 | `Konstellation_Publisher` | kOA mapped | deployment publisher |
 | `kor` | kOA mapped | mobile projection client |
 | `kristal-7` | kOA mapped | canonical standard repository |
 | `Kristal-Grand-Challenges` | research | math challenge research workbench |
-| `KristalDiag` | kOA mapped | conformance suite |
 | `LevelUpDiag` | kOA mapped | neutral diagnostics frame |
 | `levelupdiag_ariane` | kOA mapped | conformance diagnostic |
-| `mediatheque` | kOA mapped | primary implementation |
 | `RepoDiagSimdjson` | kOA support | generic repository diagnostics |
 | `SemantiK_Architect_GF_Source` | kOA support | language source |
 | `SemantiK_Phrase_Ops_Console` | kOA mapped | multilingual ops console |
