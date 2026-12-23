@@ -59,4 +59,8 @@ Voir [Utilités et patterns de workflow](26-Utilites-et-workflows.md).
 
 ## Observer les parcours dans le graphe
 
-La [vue kOA Graph](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) permet de suivre cinq lignes focalisées, puis de révéler les branches et leurs preuves. Les trois parcours principaux proviennent de la publication documentaire; les affichages additionnels [Koali → UCKK](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=koali#cartographie) et [eKole → revue](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie) sont des chemins de navigation supplémentaires, pas des affirmations de qualification runtime.
+La [vue kOA Graph](https://rejean-mccormick.github.io/kOA-Graph/index.html#cartographie) permet de suivre cinq lignes focalisées, puis de révéler les branches et leurs preuves. Les trois parcours principaux proviennent de la publication documentaire; les affichages additionnels [Koali → UCKK](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=koali#cartographie) et [eKole → revue](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=ekole#cartographie) sont des chemins de navigation supplémentaires, pas des affirmations de qualification runtime.
+
+## Évolutions — 2026-12-23
+
+Les nouveaux chemins de conception et navigation sont documentés par kOA-Workflow, kOA-Wormhole et OrKestra; voir [la synthèse datée](30-Actualisation-2026-12-23.md). Il s’agit de compositions et prototypes locaux, non de preuve de déploiement.

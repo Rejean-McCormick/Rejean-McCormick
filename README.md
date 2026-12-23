@@ -7,20 +7,20 @@
 
 This profile is the public atlas of the kOA initiative, not a personal portfolio and not a monolithic application. Its purpose is to help people find the right system, understand why it exists, follow the flows between systems and identify who owns each decision, state or artifact.
 
-**Map revision: 16 December 2026.** The architecture baseline is the C0 final-system design (55 repository roles, 24 functional chains, 26 target boundaries). Separately, this atlas links **all 105 other public repositories observed under this account** at the time of revision (including those 55, excluding this profile). Public availability is not a membership, integration, readiness or production verdict.
+**Map revision: 23 December 2026.** The C0 final-system design preserves 55 historical repository roles, 24 functional chains and 26 target boundaries. The current C0 registry distinguishes 54 selectable canonical roles, 29 additional repositories, 4 companion tools and 11 local-only roots (98 selectable roots; 100 historical/current entries). Independently, the public GitHub directory observed on 23 December contains **118 repositories, including this profile**: this atlas links all **117 other public repositories**, including 3 GitHub-archived identities. Public availability is not a membership, integration, readiness or production verdict. The C0 observation of 21 December (115 public identities) remains a dated baseline, not the current directory count.
 
 ## Explore the system
 
 | Start with | What you will find |
 |---|---|
-| **[kOA Graph — interactive map](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie)** | Five focused pathways with systems, contracts, documents and dated evidence; French and English. |
-| **[Application directory](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps)** · [Dated publications](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/) | Public engineering documentation and frozen observations. |
+| **[kOA Graph — interactive map](https://rejean-mccormick.github.io/kOA-Graph/index.html#cartographie)** | Five focused pathways with systems, contracts, documents and dated evidence; French and English. |
+| **[Application directory](https://rejean-mccormick.github.io/kOA-Graph/index.html#apps)** · [Dated publications](https://rejean-mccormick.github.io/kOA-Graph/publications/) | Public engineering documentation and frozen observations. |
 | **[C0 final-system architecture](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/README.md)** · [55 owner roles](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/PORTFOLIO.md) | The intended architecture, responsibilities and ownership boundaries. |
 | **[24 functional chains](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/functional-chains/README.md)** · [26 boundaries](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/BOUNDARIES.md) | End-to-end journeys and owner-to-owner interfaces. |
 | **[Repository inventory](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/inventory/README.md)** · [Maturity and evidence](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/status/current.md) | Registry and scoped evidence; distinct from this public directory. |
 | **[initkoa.org](https://initkoa.org)** · [Konnaxion](https://konnaxion.com) · [UCKK](https://uckk.org) | Initiative, civic coordination and the Univers-Cité King Klown learning project. |
 | **[Koali Scenario Mosaic](https://koaliscenariomosaic.netlify.app/en/uses/)** · [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) | Explanatory scenarios and documentation. |
-| **[Reference corpus](reference-corpus/README.md)** | Earlier conceptual and narrative reading map (October 2026); use current owner documentation for technical details. |
+| **[Reference corpus](reference-corpus/README.md)** | Conceptual and narrative reading map (October 2026), with a [23 December update](reference-corpus/30-Actualisation-2026-12-23.md); use current owner documentation for technical details. |
 
 ## 1. The initiative: from understanding to collective action
 
@@ -49,7 +49,7 @@ The same loop can be read as **need → knowledge → choices → governed work 
 ```mermaid
 flowchart TD
     C0["C0 · architecture / coordination"]
-    K["Knowledge<br/>Skope · Médiathèque · Kristal"]
+    K["Knowledge<br/>Skope · EncyKlopedia · Médiathèque · Kristal"]
     C["Civic decisions<br/>Konnaxion"]
     O["Operational work<br/>Orgo"]
     L["Learning<br/>Ekole · UCKK-facing tools"]
@@ -57,7 +57,7 @@ flowchart TD
     V["Read / human interaction<br/>Konstellation · Kompiler · Kor"]
     H["Platform & presentation<br/>Koali · Spaces"]
     T["Trust & contracts<br/>Konfid · Interaction Kernel · Daat"]
-    D["Independent evidence<br/>Diagnostics · Doc Server · GitHub Audit"]
+    D["Independent evidence<br/>Diagnostics · Doc Server · Audit / Graph"]
     C0 -.->|maps ownership| K
     C0 -.-> C
     C0 -.-> O
@@ -84,15 +84,15 @@ flowchart TD
 
 ## 3. Follow a journey
 
-The public graph is the interactive entry point. Its source and dated releases are preserved in [kOA-Digital-Ecosystem-GitHub-Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit). The graph's knowledge route includes historical EncyKlopedia/Da’at relationships; the updated owner model below is the current orientation. A dated release records its own scope and must not be silently rewritten into a current runtime claim.
+The public graph is the interactive entry point. Its public documentary surface and dated publications are maintained in [kOA-Graph](https://github.com/Rejean-McCormick/kOA-Graph). The renamed [kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) owns audit orchestration and controlled evidence; Graph projects approved public aggregates. Publication remains explicitly gated. The graph's knowledge route includes historical EncyKlopedia/Da’at relationships; the updated owner model below is the current orientation. A dated release records its own scope and must not be silently rewritten into a current runtime claim.
 
 | Graph pathway | How to read it against the current architecture |
 |---|---|
-| **[Decision → Work → Return](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=decision#cartographie)** | Konnaxion finalizes a DecisionRecord; Orgo receives an authorized intent, owns work and returns an outcome; Konnaxion records accountability. |
-| **[Sources → Kristal → Reading](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=knowledge#cartographie)** | Skope / integrated EncyK acquires candidates; Médiathèque preserves sources; reviewed mapping/authoring and owner-controlled Kristal release precede derived reading. |
-| **[Knowledge → Publication](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=publication#cartographie)** | Approved knowledge is consumed through read views; SemantiK can realize meaning and Spek can compose editorial artifacts. Editorial approval and publication remain separate. |
-| **[Koali → Ecosystem → UCKK](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=koali#cartographie)** | Host admission and presentation are distinct from the transfer of reviewed, rights-scoped learning resources to the institutional owner. |
-| **[Ekole → Learning → Review](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie)** | Independent content powers the neutral learning engine; learning plans, simulations, assessments and real work retain separate authority. |
+| **[Decision → Work → Return](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=decision#cartographie)** | Konnaxion finalizes a DecisionRecord; Orgo receives an authorized intent, owns work and returns an outcome; Konnaxion records accountability. |
+| **[Sources → Kristal → Reading](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=knowledge#cartographie)** | Skope acquires research candidates; EncyKlopedia owns its source/index resources and provides read-only encyclopedia consultation; Médiathèque preserves source records; reviewed mapping/authoring and owner-controlled Kristal release precede derived reading. |
+| **[Knowledge → Publication](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=publication#cartographie)** | Approved knowledge is consumed through read views; SemantiK can realize meaning and Spek can compose editorial artifacts. Editorial approval and publication remain separate. |
+| **[Koali → Ecosystem → UCKK](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=koali#cartographie)** | Host admission and presentation are distinct from the transfer of reviewed, rights-scoped learning resources to the institutional owner. |
+| **[Ekole → Learning → Review](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=ekole#cartographie)** | Independent content powers the neutral learning engine; learning plans, simulations, assessments and real work retain separate authority. |
 
 ### Decision and operational accountability
 
@@ -110,7 +110,7 @@ The [C0 evidence map](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/
 
 ```mermaid
 flowchart TD
-    S["Skope / integrated EncyK<br/>Reviewed research candidates"]
+    S["Skope<br/>Reviewed research candidates"]
     M["Médiathèque<br/>Source custody"]
     A["diK / Kristalizer<br/>Reviewed lexical and mapping proposals"]
     F["Framework + Authoring Kit<br/>Canonical identity and local builds"]
@@ -129,10 +129,10 @@ flowchart TD
     R --> X
 ```
 
-- **Framework v11** is the current identity-model draft: namespace-scoped KQ/KP/KA/KS, lexical dictionaries separate from canonical identity, external Q/P references in reviewed crosswalks. Earlier standards remain historical/versioned profiles.
-- **Skope** now has a unified local research and EncyK code candidate. **EncyKlopedia** is the read-only multilingual encyclopedia in the current final-system model, rather than the acquisition authority.
+- **Framework 11.0.0-draft.4** is the current proposed identity model: namespace-scoped KQ/KP/KA/KS, lexical dictionaries separate from canonical identity, external Q/P references in reviewed crosswalks. Earlier standards remain historical/versioned profiles.
+- **Skope** 1.0.0-rc.1 is a unified local research candidate. **EncyKlopedia** preserves encyclopedia source/index resources and serves read-only multilingual consultation, rather than owning the acquisition pipeline. Existing normalized lookup remains the starting point; a new global index is not implied.
 - **Kristal-Manager** coordinates instance inventory; **Konstellation** explores concepts and approved knowledge/fleet views; **Kompiler** derives scoped context packs; **Arketype** provides design material. None becomes the canonical owner by reading or designing.
-- **diK** supplies multilingual lexical bindings. **SemantiK Architect** plans faithful realization of supplied meaning; the **Runtime Orchestrator** coordinates eligible language runtime releases. Authoritative content, translations and grammatical runtime versions are not interchangeable.
+- **diK** supplies multilingual lexical bindings. **SemantiK Architect** plans faithful realization of supplied meaning; the **Runtime Orchestrator** coordinates eligible language runtime releases. Authoritative content, translations and grammatical runtime versions are not interchangeable. SemantiK Architect 1.3.0-alpha.2 distinguishes 41 GF composition candidates from three separately RELEASED, bounded French Konstellation RuntimeSets; this is not unrestricted runtime qualification.
 
 ### Learning and creation
 
@@ -151,9 +151,9 @@ flowchart TD
 
 These are intended or proposed compositions; consult each owner for adopted interfaces and actual qualification. Learning traces, evidence of mastery, institutional decisions and real operational effects are separate.
 
-## 4. C0 architecture — 55 registered repositories
+## 4. C0 architecture — 55 historical design roles
 
-The following families are a navigation grouping of all 55 roles in the [public C0 design metadata](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/public-architecture.v1.json). The classification describes the target role, not a claim that all applications are deployed.
+The following families are a navigation grouping of all 55 roles in the [public C0 design metadata](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/public-architecture.v1.json). The classification describes the target role, not deployment. One historical diagnostic role below was retired from active local selection on 23 December; 54 canonical roles remain selectable.
 
 ### Coordination, trust & platform
 
@@ -177,12 +177,12 @@ The following families are a navigation grouping of all 55 roles in the [public 
 
 | Area | Responsibility | Repositories |
 |---|---|---|
-| Research & intake | Bounded discovery and noncanonical candidates through integrated EncyK; experimental semantic extraction | [Skope](https://github.com/Rejean-McCormick/Skope) · [SenTient](https://github.com/Rejean-McCormick/SenTient) |
+| Research & intake | Bounded Skope discovery and noncanonical candidates; candidate semantic extraction | [Skope](https://github.com/Rejean-McCormick/Skope) · [SenTient](https://github.com/Rejean-McCormick/SenTient) |
 | Source custody | Durable source records, snapshots and representations; independently governed library instances | [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque) · [Mediatheque-blank](https://github.com/Rejean-McCormick/Mediatheque-blank) |
 | Canonical semantics | Kristal identity and epistemic conformance; local authoring and candidate builds | [Kristal-Framework](https://github.com/Rejean-McCormick/Kristal-Framework) · [Kristal-Authoring-Kit](https://github.com/Rejean-McCormick/Kristal-Authoring-Kit) |
 | Mapping & lexical preparation | Versioned lexical bindings and reviewed mapping/import proposals; non-normative design templates | [diK](https://github.com/Rejean-McCormick/diK) · [Kristalizer](https://github.com/Rejean-McCormick/Kristalizer) · [Arketype](https://github.com/Rejean-McCormick/Arketype) |
 | Instance management & publication | Inventory and eligible synchronization; authorized immutable knowledge releases and separate packaging/publication tooling | [Kristal-Manager](https://github.com/Rejean-McCormick/Kristal-Manager) · [kristal-public](https://github.com/Rejean-McCormick/kristal-public) · [Konstellation-Publisher](https://github.com/Rejean-McCormick/Konstellation-Publisher) |
-| Read & explore | Versioned consumer adapters; conceptual and fleet exploration, offline views, encyclopedia and context packs | [Kristal-Integration-Pack](https://github.com/Rejean-McCormick/Kristal-Integration-Pack) · [Konstellation](https://github.com/Rejean-McCormick/Konstellation) · [Konstellation-Light](https://github.com/Rejean-McCormick/Konstellation-Light) · [EncyKlopedia](https://github.com/Rejean-McCormick/EncyKlopedia) · [Kompiler](https://github.com/Rejean-McCormick/Kompiler) |
+| Read & explore | Versioned consumer adapters; conceptual and fleet exploration, offline views, read-only encyclopedia/source-index custody and context packs | [Kristal-Integration-Pack](https://github.com/Rejean-McCormick/Kristal-Integration-Pack) · [Konstellation](https://github.com/Rejean-McCormick/Konstellation) · [Konstellation-Light](https://github.com/Rejean-McCormick/Konstellation-Light) · [EncyKlopedia](https://github.com/Rejean-McCormick/EncyKlopedia) · [Kompiler](https://github.com/Rejean-McCormick/Kompiler) |
 | Portability | Integrity-checked knowledge and artifact containers | [Kontainer](https://github.com/Rejean-McCormick/Kontainer) |
 
 ### Language, learning, creative work & public delivery
@@ -195,7 +195,7 @@ The following families are a navigation grouping of all 55 roles in the [public 
 | Learning design & simulation | Contextual situations, educational composition and supervised collaborative missions | [Kontexte](https://github.com/Rejean-McCormick/Kontexte) · [Kompose](https://github.com/Rejean-McCormick/Kompose) · [Akor](https://github.com/Rejean-McCormick/Akor) |
 | Institutional learning | Independent media/learning assets and Moodle operations with local authorization | [UCKK-Assets](https://github.com/Rejean-McCormick/UCKK-Assets) · [UCKK-Ops-Console](https://github.com/Rejean-McCormick/UCKK-Ops-Console) |
 | Creative assets | Visual asset studio, character design, palettes and educational artwork; rights and publication remain separately governed | [Iconik](https://github.com/Rejean-McCormick/Iconik) · [Karacter](https://github.com/Rejean-McCormick/Karacter) · [Kolor](https://github.com/Rejean-McCormick/Kolor) |
-| Medical engineering | Clinical-reasoning engineering prototype with private overlays; no clinical validation or patient-care authorization | [Klinik](https://github.com/Rejean-McCormick/Klinik) |
+| Medical engineering | Active clinical-application engineering candidate (2.9.1rc1); no clinical validation or patient-care authorization | [Klinik](https://github.com/Rejean-McCormick/Klinik) |
 | Public discovery | Initiative website, documentation portal and explanatory scenario explorer | [HomePage-initkoa.org](https://github.com/Rejean-McCormick/HomePage-initkoa.org) · [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) · [Koali-Scenario-Mosaic](https://github.com/Rejean-McCormick/Koali-Scenario-Mosaic) |
 
 ### Independent owner diagnostics
@@ -204,7 +204,7 @@ The following families are a navigation grouping of all 55 roles in the [public 
 |---|---|---|
 | Civic & operational | Separately scoped qualification of civic/capsule and operational workflows | [KonnaxionDiag](https://github.com/Rejean-McCormick/KonnaxionDiag) · [LevelUpDiag-Orgo](https://github.com/Rejean-McCormick/LevelUpDiag-Orgo) |
 | Knowledge, platform & language | Independent semantic, platform and language-runtime verification | [KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) · [LevelUpDiag-kOA-Linux](https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux) · [LevelUpDiag_SemantiK-Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) |
-| Legacy medical engineering | Independent verification of legacy MediKristal; not approval of Klinik or clinical use | [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) |
+| Historical medical diagnostic role | Retired from active C0 selection on 23 December; retained only as design history, not GitHub-archived or approval of Klinik | [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) |
 
 
 ## 5. Companion tools: documentation, diagnostics and audit
@@ -215,7 +215,8 @@ These independently maintained tools observe and document the portfolio; they do
 |---|---|
 | [kOA-Doc-Server](https://github.com/Rejean-McCormick/kOA-Doc-Server) | Local documentation, wiki navigation and controlled AI-readable export; read surface, not publication or qualification authority. |
 | [kOADiag](https://github.com/Rejean-McCormick/kOADiag) | Cross-system diagnostic campaigns, static boundaries, typed contract checks and scoped evidence. |
-| [kOA-Digital-Ecosystem-GitHub-Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) | Independent observation, public-safe directory, graph and dated publications; no product authority. |
+| [kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) | Controlled audit orchestration, evidence and aggregate publication preparation; renamed from the former GitHub Audit repository. |
+| [kOA-Graph](https://github.com/Rejean-McCormick/kOA-Graph) | Public-safe graph, application directory and dated approved publications; no access to private evidence or product authority. |
 
 **Evidence lifecycle:** owner source and tests → scoped diagnostic observations → reviewed evidence → public-safe aggregate/documentary publication. Every observation is dated and tied to its scope. A snapshot is not a Git HEAD assertion, and a diagnostic PASS is not a deployment authorization.
 
@@ -231,11 +232,17 @@ These are additional public repositories, independent initiatives, research coll
 | Forms | Declarative multilingual blueprints and local preview; independent diagnostic tool | [KeyFlow](https://github.com/Rejean-McCormick/KeyFlow) · [KeyFlow-Diag](https://github.com/Rejean-McCormick/KeyFlow-Diag) |
 | Specialized collaborative work | Recursive research, engineering and innovation workbench; Keen Konnect remains the collaborative core | [Katalyse](https://github.com/Rejean-McCormick/Katalyse) |
 | Assessment | Exam composition, attempts, grading and feedback; independent owner of assessment instruments and results | [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) |
-| Vocal practice | Local-first singing, pitch/rhythm practice and repertoire prototype | [Khorus](https://github.com/Rejean-McCormick/Khorus) |
+| Vocal practice | Local-first singing, pitch/rhythm practice and repertoire prototype; range.1 candidate | [Khorus](https://github.com/Rejean-McCormick/Khorus) |
 | School & family calendar | Standalone private printable calendar companion to Ekole | [Ekole-Kalendar](https://github.com/Rejean-McCormick/Ekole-Kalendar) |
 | Immersive learning | Spatial exploration and educational world experiments | [Kin-City](https://github.com/Rejean-McCormick/Kin-City) |
-| Visual design | Selected Facet design reference and shared UI implementation guidance, not universal adoption evidence | [kOA-UI_Design-Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition) |
+| Visual design | Facet visual selection 0.8.0 and integration package 0.9.4; no universal consumer adoption evidence | [kOA-UI_Design-Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition) |
 | Institutional learning | Univers-Cité King Klown public learning and civic initiative; distinct from Ekole and Kristal | [UCKK](https://github.com/Rejean-McCormick/UCKK) |
+| Christian encyclopedia | Independent relational encyclopedia, beginning with Christian heritage; distinct from UCKK, not a Kristal canonical authority | [Univers-Cite-Chretienne](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne) |
+| Catholic calendar | Standalone explicitly Catholic calendar project | [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) |
+| Workflow workshop | Offline role-handoff simulator 1.2.1, with 100 workflows, 14 workshops and 60 patterns; no effect authority | [kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) |
+| Navigation | Wormhole v2 local offline launcher and return-navigation prototype; no SSO, authorization or execution | [kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) |
+| Assembly design | Versioned design-time recipes for bounded compositions; draft 0.3, not a runtime or authority aggregator | [OrKestra](https://github.com/Rejean-McCormick/OrKestra) |
+| Professional governance | Framework and reference material for professional governance; not a delegated product authority | [Guild](https://github.com/Rejean-McCormick/Guild) |
 
 ### Knowledge extensions, reference collections & research tools
 
@@ -243,12 +250,15 @@ These are additional public repositories, independent initiatives, research coll
 |---|---|---|
 | Recursive navigation | Proposed multilevel maps and strategic acquisition; derived, not canonical | [LattiK](https://github.com/Rejean-McCormick/LattiK) |
 | Portable reading | Knowledge-book distribution and consultation prototype | [BoKristal](https://github.com/Rejean-McCormick/BoKristal) |
-| Knowledge collections & standards | Collection work, older v10 standard baseline and proposed thematic charter; use the Framework for current identity rules | [Kristal-Kollection](https://github.com/Rejean-McCormick/Kristal-Kollection) · [KristalV10](https://github.com/Rejean-McCormick/KristalV10) · [Kristal_Thematic_Charter](https://github.com/Rejean-McCormick/Kristal_Thematic_Charter) |
+| Knowledge collections & standards | Collection identity (role unconfirmed), historical v10 standard and proposed thematic charter; use the Framework for current identity rules | [Kristal-Kollection](https://github.com/Rejean-McCormick/Kristal-Kollection) · [KristalV10](https://github.com/Rejean-McCormick/KristalV10) · [Kristal_Thematic_Charter](https://github.com/Rejean-McCormick/Kristal_Thematic_Charter) |
 | Source corpus | Independent Catholic source acquisition staging and thematic indexing for a media-library instance | [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) |
-| Medical-domain history | Independent predecessor/related medical engineering; Klinik has its own scope | [MediKristal](https://github.com/Rejean-McCormick/MediKristal) |
-| Knowledge presentation | Wiki experiments and independent knowledge exploration | [Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) |
+| Medical reference | Deterministic noncanonical medical knowledge compiler and reference source; not strict-v11 admission or clinical authorization | [Pathos](https://github.com/Rejean-McCormick/Pathos) |
+| Medical engineering history | Retired from active C0 selection on 23 December; public historical predecessor, not GitHub-archived | [MediKristal](https://github.com/Rejean-McCormick/MediKristal) |
+| Catholic knowledge hosting | Derived Kristal-hosting migration baseline; public repository identity does not qualify underlying knowledge or publication | [kristal-catho](https://github.com/Rejean-McCormick/kristal-catho) |
+| Knowledge presentation | Public identity; current product role not established by the observed inventory | [Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) |
 | Language tools | GF resource engineering and audit; external grammatical resources are not semantic authority | [Grammatical-Framework-audit](https://github.com/Rejean-McCormick/Grammatical-Framework-audit) · [Grammatical-Framework-Albanian](https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian) |
-| Diagnostic tools | Independent diagnostic repositories, including the LevelUpDiag framework/adaptations; inspect each target configuration | [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) · [LevelUpDiag-Kristal](https://github.com/Rejean-McCormick/LevelUpDiag-Kristal) |
+| Diagnostic tools | Independent diagnostic framework and historical consolidated Kristal adaptation; inspect each target configuration | [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) · [LevelUpDiag-Kristal](https://github.com/Rejean-McCormick/LevelUpDiag-Kristal) |
+| Independent targeted diagnostics | Daat external-boundary checks, Konductor agent-work checks, and Klinik/Pathos engineering checks; no general qualification | [Daat_Diag](https://github.com/Rejean-McCormick/Daat_Diag) · [Konductor-Diag](https://github.com/Rejean-McCormick/Konductor-Diag) · [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag) |
 
 ### Research, civic institutions & infrastructure
 
@@ -258,7 +268,7 @@ These are additional public repositories, independent initiatives, research coll
 | Institutional effectiveness | Québec collective-resource and institutional reform research; public-contract/subsidy accountability investigations | [Construire-Efficacite-Quebec](https://github.com/Rejean-McCormick/Construire-Efficacite-Quebec) · [public-contracts-subsidies-accountability](https://github.com/Rejean-McCormick/public-contracts-subsidies-accountability) |
 | Civic systems & governance | Power and counterpower, voting research, peace/reconstruction framework | [Power-Dynamics](https://github.com/Rejean-McCormick/Power-Dynamics) · [VotingMachine](https://github.com/Rejean-McCormick/VotingMachine) · [Freeze-Vote-Rebuild-Operational-Peace-Framework](https://github.com/Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework) |
 | Scientific & applied programs | Mathematical speculation, scientific diffusion and applied learning/rehabilitation research; not clinical claims | [Pi-Theory](https://github.com/Rejean-McCormick/Pi-Theory) · [Science-Silk-Road-Koali](https://github.com/Rejean-McCormick/Science-Silk-Road-Koali) · [Projet-ORPHEE-Walk-Straight](https://github.com/Rejean-McCormick/Projet-ORPHEE-Walk-Straight) |
-| AI & identity research | Experimental AI and identity research outside the authoritative owner architecture | [OurAI](https://github.com/Rejean-McCormick/OurAI) · [Ame-Artificielle](https://github.com/Rejean-McCormick/Ame-Artificielle) |
+| AI & identity research | Public identities outside the authoritative owner architecture; OurAI role unconfirmed, Ame-Artificielle independent identity research | [OurAI](https://github.com/Rejean-McCormick/OurAI) · [Ame-Artificielle](https://github.com/Rejean-McCormick/Ame-Artificielle) |
 | Institutional dossiers | Independent fit, pressure-test and briefing material; no affiliation or endorsement implied | [Konnaxion-Ashoka-Systems-Change-Dossier](https://github.com/Rejean-McCormick/Konnaxion-Ashoka-Systems-Change-Dossier) · [Partners-for-Public-Good-Pressure-Test-Koali](https://github.com/Rejean-McCormick/Partners-for-Public-Good-Pressure-Test-Koali) · [kOA-Obama-Foundation-Briefing](https://github.com/Rejean-McCormick/kOA-Obama-Foundation-Briefing) |
 
 ### Culture, literature & transmission
@@ -275,6 +285,14 @@ These are additional public repositories, independent initiatives, research coll
 |---|---|---|
 | Archived references | Historical navigation only; not substitutes for the current owner and verifier repositories | [Kristal-Reference](https://github.com/Rejean-McCormick/Kristal-Reference) · [Konnaxion-LevelUpDiag](https://github.com/Rejean-McCormick/Konnaxion-LevelUpDiag) · [Konnaxion-SecurityDiag](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag) |
 
+
+### Reading the current evidence
+
+- Konnaxion/Orgo guard decision-execution and returned impact with replay/reconciliation boundaries; a delivery receipt is not a business outcome. Local engineering evidence does not prove public production.
+- Konductor 0.4.0.dev0 is a local durable-work candidate; the dated local test report records 87 passed and one real-sandbox test deselected. Full normative Q01–Q40 qualification is not established.
+- The normal Full Konstellation reader now follows the Manager ML6 register (127 Kristals, 45 repositories, six languages); this is distinct from the historical bounded C1 profile and does not imply publication or new semantic qualification.
+- OrKestra's staged 170-assignment campaign is a design and qualification plan, not 170 completed integrations. Native owner receipts remain necessary; no autonomous effect authority follows from a recipe.
+- For evidence scope and further owner references, read [the dated corpus update](reference-corpus/30-Actualisation-2026-12-23.md).
 
 ## 7. Independent supporting ecosystems
 

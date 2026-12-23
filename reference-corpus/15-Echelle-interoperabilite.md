@@ -4,6 +4,8 @@
 
 # Échelle, instances souveraines et interopérabilité
 
+> Les références Kristal v6 de cette page décrivent la base historique d’octobre. Le standard proposé courant est Framework 11.0.0-draft.4; les garanties restent liées à chaque version et à sa qualification.
+
 L’architecture est destinée à pouvoir être composée à plusieurs échelles :
 
 **une personne → une équipe → une communauté → une école → une organisation → une municipalité → une université → un gouvernement → un réseau international**

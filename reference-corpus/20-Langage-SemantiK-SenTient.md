@@ -69,3 +69,7 @@ Voir [Écosystèmes et outils de soutien](27-Ecosystemes-de-soutien.md).
 - [Ars Magna Lulli](https://github.com/MA-Gustave/Ars-Magna-Lulli)
 - [GF Zone Auditor](https://github.com/Rejean-McCormick/SemantiK-Architect-GF-Zone-Auditor)
 - [Grammatical Framework audit](https://github.com/Rejean-McCormick/Grammatical-Framework-audit)
+
+## Précision SemantiK — 2026-12-23
+
+SemantiK Architect 1.3.0-alpha.2 distingue 41 compositions GF candidates de trois RuntimeSets Konstellation français déjà RELEASED dans un périmètre borné. Réalisation, qualification, publication et activation restent différentes. diK possède les identités lexicales; le Framework gouverne les identités sémantiques canoniques.

@@ -18,9 +18,12 @@ Il n’est pas conçu comme une application monolithique. Il relie plusieurs sys
 | **Koali Spaces** | composition de présentation, shell, routage et lifecycle des Spaces; pas d’autorité métier |
 | **Konnaxion** | état civique/public, coordination, consultation, délibération, DecisionRecords et accountability |
 | **Orgo** | exécution opérationnelle : Signals, Cases, WorkflowVersions, Tasks, IntegrationOperations, résultats et preuve d’exécution |
-| **EncyKlopedia** | découverte/acquisition de sources, résolution de fournisseurs, snapshots/evidence immuables et handoff de corpus |
+| **Skope** | recherche et acquisition de candidats; accès structuré aux ressources |
+| **EncyKlopedia** | garde des ressources source/index de l’encyclopédie et consultation multilingue en lecture |
+| **Médiathèque** | garde durable des sources, snapshots et représentations |
 | **SenTient** | extraction, résolution et réconciliation candidates; pas d’autorité de reconnaissance |
-| **Da’at** | mapping, ACL et frontière d’adaptation vers les contrats Kristal natifs |
+| **Da’at** | interopérabilité externe explicitement adoptée; aucune connexion active déclarée au 12 décembre |
+| **diK / Kristalizer** | identités lexicales et propositions de mapping/import revues, sans admission canonique automatique |
 | **Kristal** | référents, Kristal State, valuations, applicability, provenance, validation/reconnaissance, lineage et actionability |
 | **Interaction Kernel** | enveloppes/profils versionnés, commandes, requêtes, événements, receipts, échange d’artefacts; aucun état métier des participants |
 | **SemantiK Architect** | planification/réalisation sémantique-vers-humain et articulation multilingue |
@@ -40,7 +43,7 @@ La décision publique/collaborative et son exécution restent séparées.
 
 ### Flux de connaissance
 
-**source → EncyKlopedia → Da’at → Kristal → artefact/projection consommateur**
+**source → Skope / Médiathèque → mapping et authoring revus → Framework + propriétaire → qualification → projection autorisée**
 
 Acquisition, mapping, validation et projection ne sont pas une seule autorité.
 
@@ -80,16 +83,20 @@ Voir aussi : [Modèle d’autorité et frontières](05-Modele-autorite-et-fronti
 - [Interaction Kernel](https://github.com/Rejean-McCormick/Interaction-Kernel)
 - [SemantiK Architect](https://github.com/Rejean-McCormick/SemantiK-Architect)
 
-## Observation documentaire — 2026-11-02
+## Observation documentaire — 2026-11-02 (historique; liens migrés vers kOA-Graph le 23 décembre)
 
-La [page publique GitHub Audit](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps) réunit les fiches et les liens de documentation. Le [graphe interactif](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie) propose cinq parcours de lecture (les trois parcours archivés du registre et les chemins additionnels Koali/eKole actuellement visibles côté interface). Les [publications datées](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/publications/) conservent la provenance documentaire sans remplacer l’autorité des dépôts propriétaires.
+La [surface documentaire publique, désormais kOA-Graph](https://rejean-mccormick.github.io/kOA-Graph/index.html#apps) réunit les fiches et les liens de documentation. Le [graphe interactif](https://rejean-mccormick.github.io/kOA-Graph/index.html#cartographie) propose cinq parcours de lecture (les trois parcours archivés du registre et les chemins additionnels Koali/eKole actuellement visibles côté interface). Les [publications datées](https://rejean-mccormick.github.io/kOA-Graph/publications/) conservent la provenance documentaire sans remplacer l’autorité des dépôts propriétaires.
 
 Une campagne historique portant sur 49 dépôts et une liste documentaire plus étendue ne sont pas contradictoires : ce sont des **périmètres et dates différents**, pas un jugement sur l’appartenance des applications. Les chemins additionnels et les liens documentés ne sont pas une qualification globale des intégrations.
 
 ### Composants désormais référencés dans la carte publique
 
-- [eKole](https://github.com/Rejean-McCormick/Ekole) : moteur neutre d’apprentissage, contenu distinct et revue enseignante; [parcours eKole](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=ekole#cartographie). Les compositions [Kontexte](https://github.com/Rejean-McCormick/Kontexte), [Kompose](https://github.com/Rejean-McCormick/Kompose), [Akor](https://github.com/Rejean-McCormick/Akor) et Orgo restent sous leurs propres responsabilités.
-- [Koali / UCKK](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?parcours=koali#cartographie) : vue de composition et frontière de publication explicite; UCKK ne devient pas une base partagée avec la Médiathèque kOA.
+- [eKole](https://github.com/Rejean-McCormick/Ekole) : moteur neutre d’apprentissage, contenu distinct et revue enseignante; [parcours eKole](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=ekole#cartographie). Les compositions [Kontexte](https://github.com/Rejean-McCormick/Kontexte), [Kompose](https://github.com/Rejean-McCormick/Kompose), [Akor](https://github.com/Rejean-McCormick/Akor) et Orgo restent sous leurs propres responsabilités.
+- [Koali / UCKK](https://rejean-mccormick.github.io/kOA-Graph/index.html?parcours=koali#cartographie) : vue de composition et frontière de publication explicite; UCKK ne devient pas une base partagée avec la Médiathèque kOA.
 - [Kompiler](https://github.com/Rejean-McCormick/Kompiler) : Context Packs en lecture, sans nouvelle autorité sur Kristal; [Spek](https://github.com/Rejean-McCormick/Spek) : composition éditoriale, indépendante des réalisations SemantiK.
 - [Kolor](https://github.com/Rejean-McCormick/Kolor) et [Karacter](https://github.com/Rejean-McCormick/Karacter) : outils créatifs publics, à distinguer des diagnostics et des garanties runtime.
 - [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque), [Kristal-Authoring-Kit](https://github.com/Rejean-McCormick/Kristal-Authoring-Kit) et [KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) : dépôts publics identifiables dont les responsabilités sont séparées.
+
+## Actualisation — 2026-12-23
+
+Voir [les frontières et l’état documentaire du 23 décembre](30-Actualisation-2026-12-23.md). C0 conserve 55 rôles de conception historiques, dont 54 sélectionnables, 24 chaînes et 26 frontières cibles. kOA-Audit orchestre les campagnes contrôlées; kOA-Graph projette la documentation publique approuvée. Les données publiques ne sont pas une attestation de qualification.

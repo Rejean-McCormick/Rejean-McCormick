@@ -41,7 +41,7 @@ Couche de lectures explicables d’une participation/vote : baseline ordinaire +
 Autorité d’exécution opérationnelle : Signals, Cases, WorkflowVersions, Tasks, IntegrationOperations, résultats et evidence.
 
 ## EncyKlopedia
-Système d’acquisition : découverte/résolution de sources, snapshots/evidence immuables, provenance et handoff de corpus.
+Encyclopédie multilingue en lecture et garde de ses ressources source/index. La recherche/acquisition relève de Skope; la garde durable des sources relève de Médiathèque.
 
 ## Kristal
 Mémoire structurée portable : référents, assertions, valuations, applicability, provenance, validation/reconnaissance, conflicts/lineage et actionability.
@@ -50,7 +50,7 @@ Mémoire structurée portable : référents, assertions, valuations, applicabili
 Structure canonique de données du standard Kristal pour représenter l’état épistémique portable.
 
 ## Da’at
-Frontière de mapping/ACL/anti-corruption vers les contrats Kristal natifs.
+Frontière d’interopérabilité externe explicitement adoptée; aucune connexion active déclarée au 12 décembre 2026. Les échanges internes adoptés relèvent d’Interaction Kernel.
 
 ## Interaction Kernel
 Protocole inter-systèmes pour Commands, Queries, Events, Receipts, résultats, artefacts, reliable delivery et réconciliation. Ne possède pas l’état métier des participants.
@@ -120,3 +120,17 @@ Capacité à préserver pourquoi, état, sources, incertitudes, responsabilités
 
 ## Offline continuity
 Capacité du cœur local à continuer les fonctions prévues par son profil, ou à se dégrader explicitement, lorsque des services externes deviennent indisponibles.
+
+## Compléments — 2026-12-23
+
+**Skope** : recherche, acquisition candidate et accès structuré.
+
+**diK** : identités et représentations lexicales séparées de l’identité canonique.
+
+**kOA-Audit / kOA-Graph** : collecte contrôlée et projection documentaire publique approuvée, respectivement.
+
+**OrKestra** : recettes de composition au niveau conception. **kOA-Workflow** : ateliers locaux de handoffs. **kOA-Wormhole** : navigation et retour locaux, pas de SSO.
+
+**Pathos / Klinik** : référence médicale non canonique et application clinique candidate, respectivement; aucune autorisation clinique.
+
+**Univers-Cité chrétienne (UCC)** : encyclopédie relationnelle distincte d’UCKK.

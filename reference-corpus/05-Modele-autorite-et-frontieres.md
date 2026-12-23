@@ -27,7 +27,7 @@ Un composant peut demander une opération à un autre, recevoir un résultat, tr
 
 - Konnaxion peut posséder un **DecisionRecord** sans devenir le système de tâches d’Orgo.
 - Orgo peut exécuter un workflow issu d’une décision sans réécrire rétroactivement cette décision.
-- EncyKlopedia peut préserver une source et produire des candidats sans devenir l’autorité de validation de Kristal.
+- EncyKlopedia conserve ses ressources source/index et sert la consultation; Skope produit les candidats de recherche, Médiathèque garde les sources. Aucun de ces rôles ne devient l’autorité d’admission Kristal.
 - Kristal peut indiquer une `actionability` sans devenir l’autorité opérationnelle qui exécute l’action.
 - UCKK peut matérialiser une projection d’un artefact Kristal sans devenir le canon Kristal.
 - Koali Spaces peut activer une surface sans activer un Runtime Pack.
@@ -60,3 +60,7 @@ Le Kristal conserve aussi les règles suivantes : immutabilité des références
 - [Konnaxion — boundaries and ownership](https://github.com/Rejean-McCormick/Konnaxion/blob/main/docs/Technical-Reference/BOUNDARIES_AND_OWNERSHIP.md)
 - [Orgo — boundaries and ownership](https://github.com/Rejean-McCormick/Orgo/blob/master/docs/Technical-Reference/BOUNDARIES_AND_OWNERSHIP.md)
 - [SemantiK — ecosystem boundaries](https://github.com/Rejean-McCormick/SemantiK-Architect/blob/main/docs/15_ECOSYSTEM_BOUNDARIES.md)
+
+## Précision au 2026-12-23
+
+Daat est une frontière externe opt-in; Interaction Kernel porte les contrats internes adoptés. OrKestra compose des recettes au niveau conception, kOA-Workflow simule des handoffs et kOA-Wormhole navigue; aucun ne reçoit par composition une autorité d’exécution. Voir [actualisation](30-Actualisation-2026-12-23.md).

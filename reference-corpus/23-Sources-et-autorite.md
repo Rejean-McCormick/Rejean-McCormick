@@ -57,9 +57,13 @@ Grammatical Framework / RGL conserve son autorité propre d’exécution et de s
 
 - Konnaxion → Orgo : décision civique vers exécution gouvernée;
 - Orgo → Konnaxion : impact/accountability;
-- EncyKlopedia → Da’at : handoff de corpus/evidence, sans validation épistémique automatique;
+- Skope / Médiathèque → préparation lexicale et authoring → qualification et admission propriétaire : aucune validation automatique. L’ancien handoff EncyKlopedia → Da’at reste une référence historique, non une intégration active;
 - Kristal → UCKK : projection consommateur rebuildable;
 - GF/Wordbench → SemantiK : artefacts linguistiques + preuves, puis conformance/runtime propre à SemantiK;
 - Koali Spaces ↔ applications : présentation/routage sans absorption de l’état métier.
 
 Voir aussi : [Artefacts, contrats et lifecycles](28-Artefacts-contrats-lifecycles.md).
+
+## Sources courantes — 2026-12-23
+
+[kOA-Digital-Ecosystem](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem) coordonne la carte des frontières; [kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) conserve la collecte contrôlée et [kOA-Graph](https://github.com/Rejean-McCormick/kOA-Graph) porte les projections publiques. Les dépôts propriétaires restent l’autorité de leur code, contrats et qualification. Voir [la synthèse datée](30-Actualisation-2026-12-23.md).

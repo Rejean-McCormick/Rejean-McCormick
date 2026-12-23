@@ -12,13 +12,13 @@ Cette séparation est importante : un outil de diagnostic peut mesurer, vérifie
 
 Le Kristal regroupe cette fonction comme une famille de tooling, tout en gardant chaque outil distinct :
 
-- **Konnaxion SecurityDiag** — qualification sécurité et durcissement de déploiement;
+- **Konnaxion SecurityDiag (archive historique GitHub)** — ancienne référence de qualification sécurité et de durcissement;
 - **Konnaxion LevelUpDiag** — diagnostic/qualification de Konnaxion;
 - **LevelUpDiag kOA-Linux** — validation et qualification de Koali;
 - **LevelUpDiag Kristal** — qualification du système Kristal;
 - **LevelUpDiag Orgo** — qualification d’Orgo;
 - **LevelUpDiag SemantiK Architect** — qualification de SemantiK;
-- **LevelUpDiag MediKristal** — qualification de MediKristal.
+- **LevelUpDiag MediKristal** — diagnostic historique de MediKristal, retiré de la sélection C0 active le 23 décembre (non archivé sur GitHub).
 
 ## Principe
 
@@ -39,7 +39,7 @@ Cette même règle s’applique au sous-écosystème GF : **Wordbench produit de
 
 ## Références détaillées
 
-### Konnaxion SecurityDiag
+### Konnaxion SecurityDiag (historique)
 
 - [Security model](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag/blob/main/docs/SECURITY_MODEL.md)
 - [Level contract](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag/blob/main/docs/LEVEL_CONTRACT.md)
@@ -62,3 +62,7 @@ Cette même règle s’applique au sous-écosystème GF : **Wordbench produit de
 - [LevelUpDiag Orgo](https://github.com/Rejean-McCormick/LevelUpDiag-Orgo)
 - [LevelUpDiag SemantiK Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect)
 - [GF Wordbench](https://github.com/MA-Gustave/GF_Wordbench)
+
+## Diagnostics actuels — 2026-12-23
+
+[KonnaxionDiag](https://github.com/Rejean-McCormick/KonnaxionDiag) reste le point actif de qualification civique. [Daat_Diag](https://github.com/Rejean-McCormick/Daat_Diag), [Konductor-Diag](https://github.com/Rejean-McCormick/Konductor-Diag) et [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag) portent des vérifications ciblées. [kOADiag](https://github.com/Rejean-McCormick/kOADiag) mène des campagnes transversales indépendantes. Les contrôles Klinik/Pathos ne sont ni validation clinique ni autorisation de soins.

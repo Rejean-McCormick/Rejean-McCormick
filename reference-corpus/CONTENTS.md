@@ -3,6 +3,8 @@
 The corpus is a stable map of the kOA initiative. It deliberately avoids freezing maturity into one scalar or treating scenario compositions as production evidence.
 
 ## Orientation
+
+- [30 — Actualisation du 23 décembre 2026](30-Actualisation-2026-12-23.md)
 - [Reference Corpus home](README.md)
 - [Guide de lecture](Guide-de-lecture.md)
 - [Glossaire](Glossaire.md)

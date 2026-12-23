@@ -2,6 +2,8 @@
 
 # kOA Reference Corpus
 
+> Ce corpus conserve la synthèse d’octobre et sa provenance. [Actualisation du 23 décembre 2026](30-Actualisation-2026-12-23.md) : carte publique, responsabilités courantes et nouvelles identités. Les schémas historiques ne sont pas des déclarations de runtime.
+
 ## Carte générale de l’initiative kOA
 
 Ce wiki est la **carte de lecture du corpus kOA**. Il ne remplace pas les dépôts techniques, leurs contrats, leurs tests ni leurs documents normatifs. Il relie les concepts, systèmes, sous-systèmes, utilités et frontières d’autorité afin qu’une personne puisse comprendre l’ensemble sans devoir deviner comment les pièces s’emboîtent.

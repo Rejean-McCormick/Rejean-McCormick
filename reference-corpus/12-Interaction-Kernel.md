@@ -44,3 +44,7 @@ L’Interaction Kernel possède les **enveloppes, profils et garanties d’écha
 - [Artifact interchange](https://github.com/Rejean-McCormick/Interaction-Kernel/blob/main/docs/artifact-interchange.md)
 - [Conformance](https://github.com/Rejean-McCormick/Interaction-Kernel/blob/main/docs/conformance.md)
 - [Kristal / Da’at](https://github.com/Rejean-McCormick/Interaction-Kernel/blob/main/docs/kristal-daat.md)
+
+## Précision au 2026-12-23
+
+Interaction Kernel est la frontière interne typée et opt-in; Daat traite les échanges externes explicitement adoptés. Un receipt de transport ne prouve ni effet métier, ni décision, ni admission. Voir les [chaînes C0](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/functional-chains/README.md).

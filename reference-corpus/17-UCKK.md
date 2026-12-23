@@ -43,3 +43,7 @@ Les échanges avec Koali passent par des frontières explicites de publication/i
 - [UCKK](https://github.com/Rejean-McCormick/UCKK)
 - [UCKK Assets](https://github.com/Rejean-McCormick/UCKK-Assets)
 - [UCKK Ops Console](https://github.com/Rejean-McCormick/UCKK-Ops-Console)
+
+## Complément — 2026-12-23
+
+[Univers-Cite-Chretienne](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne) constitue une encyclopédie relationnelle distincte de l’UCKK. Son premier corpus patrimonial chrétien ne limite pas nécessairement sa vocation. [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) est un calendrier autonome explicite. L’existence d’une source publique ne donne aucun droit d’activation sur un runtime institutionnel.

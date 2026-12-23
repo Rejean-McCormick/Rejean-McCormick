@@ -90,3 +90,7 @@ Le Kristal conserve ces catégories afin qu’une intégration puisse être fort
 - [GF Observatory](https://github.com/MA-Gustave/GF_Observatory)
 - [Ars Magna Lulli](https://github.com/MA-Gustave/Ars-Magna-Lulli)
 - [SemantiK Architect — ecosystem boundaries](https://github.com/Rejean-McCormick/SemantiK-Architect/blob/main/docs/15_ECOSYSTEM_BOUNDARIES.md)
+
+## Précision — 2026-12-23
+
+Les ressources GF/RGL restent des dépendances spécialisées de réalisation linguistique. Les compositions candidates ne deviennent ni des ressources normatives, ni une admission canonique ou une autorisation d’activation du fait de leur publication.

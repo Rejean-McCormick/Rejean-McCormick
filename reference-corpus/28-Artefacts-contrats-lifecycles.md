@@ -16,7 +16,7 @@ La carte des composants devient beaucoup plus utile lorsqu’elle montre **ce qu
 | **Case** | conteneur de suivi opérationnel Orgo |
 | **Task** | unité de travail assignable/exécutable |
 | **IntegrationOperation** | effet/intégration gouverné avec état/retry/receipt |
-| **Corpus Harvest Handoff** | transfert d’evidence/candidats EncyKlopedia → Da’at |
+| **Corpus Harvest Handoff** | ancien transfert d’evidence/candidats EncyKlopedia → Da’at (historique) |
 | **Kristal State** | état de connaissance structuré |
 | **Working Artifact** | artefact de travail non nécessairement reconnu |
 | **Reference Artifact** | artefact reconnu/versionné consommable |
@@ -40,7 +40,7 @@ La carte des composants devient beaucoup plus utile lorsqu’elle montre **ce qu
 
 ### Acquisition → connaissance
 
-- `encyklopedia.corpus-harvest-handoff/1.0.0` — **EncyKlopedia → Da’at**; transfère evidence et candidats sans valider automatiquement.
+- `encyklopedia.corpus-harvest-handoff/1.0.0` — **EncyKlopedia → Da’at**, contrat historique; ne décrit pas la chaîne interne active au 23 décembre. Daat est réservé aux adoptions externes explicites.
 - `Kristal Standard 6.0.0` — contrat du Kristal State, assertions, valuations, provenance, validation et actionability.
 - `Referent Registry 1.0.0` — identité/résolution des référents.
 

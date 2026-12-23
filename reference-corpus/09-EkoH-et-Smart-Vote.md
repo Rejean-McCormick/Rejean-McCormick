@@ -40,3 +40,7 @@ Les signaux historiques peuvent contribuer à rendre visibles des compétences o
 
 - [Konnaxion — EkoH / Smart Vote](https://github.com/Rejean-McCormick/Konnaxion/tree/main/docs/Technical-Reference)
 - [Konnaxion](https://github.com/Rejean-McCormick/Konnaxion)
+
+## État documentaire — 2026-12-23
+
+Les transferts de travail et opérations locales documentés en décembre ne donnent pas un rang universel ni une nouvelle souveraineté. EkoH reste contextuel; une contribution ou une réception de contrat ne prouve pas un effet décisionnel.

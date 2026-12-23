@@ -4,6 +4,8 @@
 
 # IA, accélération et déterminisme
 
+> Les références Kristal v6 de cette page décrivent la base historique d’octobre. Le standard proposé courant est Framework 11.0.0-draft.4; les garanties restent liées à chaque version et à sa qualification.
+
 kOA n’est pas fondé sur l’idée que l’IA doit devenir l’autorité centrale d’une société.
 
 Le principe général est plutôt :

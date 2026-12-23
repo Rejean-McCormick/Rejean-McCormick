@@ -97,3 +97,7 @@ Voir aussi : [EkoH et Smart Vote](09-EkoH-et-Smart-Vote.md), [Orgo](10-Orgo.md) 
 - [Konnaxion Capsule Manager](https://github.com/Rejean-McCormick/Konnaxion-Capsule-Manager)
 - [Konnaxion SecurityDiag](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag)
 - [Konnaxion LevelUpDiag](https://github.com/Rejean-McCormick/Konnaxion-LevelUpDiag)
+
+## État documentaire — 2026-12-23
+
+Le retour d’impact et la décision/exécution sont gouvernés par les propriétaires respectifs, avec rejeu et réconciliation bornés. Une réception de transport n’est pas un effet métier. Les travaux EkoH/keenKonnect de décembre restent de l’ingénierie locale; pas de qualification globale de production.

@@ -4,6 +4,8 @@
 
 # Guide de lecture
 
+> Commencer par [l’actualisation du 23 décembre 2026](30-Actualisation-2026-12-23.md), puis lire le récit source et les documents propriétaires.
+
 ## Ce wiki est une carte, pas la source de vérité technique
 
 Le **kOA Reference Corpus** relie des systèmes dont les rythmes d’évolution sont différents. Pour éviter qu’un wiki de synthèse devienne une deuxième autorité ou vieillisse après chaque sprint, les règles suivantes s’appliquent :
@@ -32,7 +34,7 @@ Commencer par :
 
 ### Parcours système
 
-**Koali → Konnaxion → Orgo → EncyKlopedia / SenTient / Da’at / Kristal → Interaction Kernel → SemantiK → UCKK**
+**Koali → Konnaxion → Orgo → Skope / Médiathèque / Kristal → Interaction Kernel → SemantiK → UCKK**. EncyKlopedia sert la lecture et Daat les adoptions externes; ce parcours de lecture n’est pas une chaîne d’intégration automatique.
 
 Commencer par :
 - [Koali / kOA-Linux](06-Koali-kOA-Linux.md)

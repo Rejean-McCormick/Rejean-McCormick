@@ -93,3 +93,7 @@ Elle permet de demander au corpus non seulement **« quels composants existent? 
 - quelles capacités doivent survivre offline?
 
 Voir aussi : [Scénarios et usages](16-Scenarios-et-usages.md) et [Artefacts, contrats et lifecycles](28-Artefacts-contrats-lifecycles.md).
+
+## Nouvelles surfaces — 2026-12-23
+
+[kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) 1.2.1 propose localement 100 workflows, 14 ateliers et 60 patterns de handoff. [kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) v2 propose navigation et retour hors ligne; sans SSO ni effet métier. [OrKestra](https://github.com/Rejean-McCormick/OrKestra) fournit des recettes de composition versionnées au niveau conception; pas de runtime souverain.

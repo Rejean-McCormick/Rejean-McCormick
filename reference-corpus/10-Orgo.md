@@ -49,3 +49,7 @@ Orgo possède notamment **Signal, WorkflowVersion, Case, Task, IntegrationOperat
 - [Orgo Worlds — README](https://github.com/Rejean-McCormick/Orgo-Worlds/blob/main/docs/README.md)
 
 Pour l’état courant : [État courant et sources vivantes](24-Etat-courant.md).
+
+## État documentaire — 2026-12-23
+
+La chaîne Konnaxion → Orgo → retour d’impact reste bornée par les contrats adoptés, le rejeu et la réconciliation. Orgo conserve les effets métier; receipt et résultat sont distincts. Les ateliers kOA-Workflow et recettes OrKestra ne créent pas de Cases ou Tasks sans admission du propriétaire.
