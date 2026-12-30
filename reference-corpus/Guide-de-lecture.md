@@ -4,7 +4,7 @@
 
 # Guide de lecture
 
-> Commencer par [l’actualisation du 23 décembre 2026](30-Actualisation-2026-12-23.md), puis lire le récit source et les documents propriétaires.
+> Commencer par [l’actualisation du 30 décembre 2026](31-Actualisation-2026-12-30.md), puis lire le récit source et les documents propriétaires. Le [relevé du 23 décembre](30-Actualisation-2026-12-23.md) conserve le périmètre de cette édition.
 
 ## Ce wiki est une carte, pas la source de vérité technique
 

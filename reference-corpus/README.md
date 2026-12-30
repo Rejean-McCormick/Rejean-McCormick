@@ -2,7 +2,7 @@
 
 # kOA Reference Corpus
 
-> Ce corpus conserve la synthèse d’octobre et sa provenance. [Actualisation du 23 décembre 2026](30-Actualisation-2026-12-23.md) : carte publique, responsabilités courantes et nouvelles identités. Les schémas historiques ne sont pas des déclarations de runtime.
+> Ce corpus conserve la synthèse d’octobre et sa provenance. [Actualisation du 30 décembre 2026](31-Actualisation-2026-12-30.md) · [Relevé du 23 décembre 2026](30-Actualisation-2026-12-23.md). Lire les schémas dans le périmètre de preuve de leur édition.
 
 ## Carte générale de l’initiative kOA
 
@@ -103,7 +103,7 @@ Cette édition a été synchronisée avec **Kristal-kOA-Ecosystem v0.4.0**. Le K
 - [initkoa.org](https://initkoa.org)
 - [Konnaxion](https://konnaxion.com)
 - [UCKK](https://uckk.org)
-- [Koali Scenario Mosaic](https://koaliscenariomosaic.netlify.app/en/uses/)
+- [Koali Scenario Mosaic](https://mosaic.uckk.org/en/uses/)
 - [Dépôts publics de Réjean McCormick](https://github.com/Rejean-McCormick)
 - [Mécanismes Abstraits par Gustave](https://github.com/MA-Gustave)
 

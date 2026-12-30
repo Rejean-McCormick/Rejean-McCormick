@@ -1,26 +1,65 @@
-# kOA — Ecosystem Map
+# Réjean McCormick — kOA
 
-**A system of systems for turning distributed human knowledge, expertise and effort into collective capacity.**
+**Socio-technical architect, independent researcher and creator.** I develop the kOA Initiative around a shared question: how can people and institutions build collective capacity while keeping control of their knowledge, decisions and work? My projects span software architecture, knowledge and language, civic institutions, education, infrastructure research and artistic creation.
+
+**Architecte sociotechnique, chercheur indépendant et créateur.** Je développe l’initiative kOA pour relier les connaissances, les décisions et l’action collective tout en préservant l’autonomie des personnes et des organisations. Ce profil donne accès à mes projets, à mes recherches et à mes publications.
+
+[About Réjean McCormick (English)](https://initkoa.org/about) · [À propos de Réjean McCormick (français)](https://initkoa.org/fr/about) · [Articles et résumés](#articles-sur-medium) · [Résultats d’audit](#audit-public--public-audit) · [ORCID](https://orcid.org/0009-0001-2086-854X)
 
 > **Know → Choose → Act → Remember → Know better.**  
 > *Connaître → Choisir → Agir → Se souvenir → Mieux connaître.*
 
-This profile is the public atlas of the kOA initiative, not a personal portfolio and not a monolithic application. Its purpose is to help people find the right system, understand why it exists, follow the flows between systems and identify who owns each decision, state or artifact.
+## Work by area · Travaux par domaine
 
-**Map revision: 23 December 2026.** The C0 final-system design preserves 55 historical repository roles, 24 functional chains and 26 target boundaries. The current C0 registry distinguishes 54 selectable canonical roles, 29 additional repositories, 4 companion tools and 11 local-only roots (98 selectable roots; 100 historical/current entries). Independently, the public GitHub directory observed on 23 December contains **118 repositories, including this profile**: this atlas links all **117 other public repositories**, including 3 GitHub-archived identities. Public availability is not a membership, integration, readiness or production verdict. The C0 observation of 21 December (115 public identities) remains a dated baseline, not the current directory count.
+| Area | Work and starting points |
+|---|---|
+| Socio-technical architecture and AI | The [kOA Digital Ecosystem](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem) organizes modular systems for knowledge, decisions, work and evidence. [Koali Spaces](https://github.com/Rejean-McCormick/Koali-Spaces) explores how independent applications can share a workspace. |
+| Knowledge, language and research | [Kristal](https://initkoa.org/technology/kristal) explores portable, verifiable knowledge. Skope, diK, SemantiK and Spek address discovery, lexical identity, language realization and publishing. See the [research programme](https://initkoa.org/research) and [Medium articles](#articles-sur-medium). |
+| Collective action and institutions | [Konnaxion](https://konnaxion.com) addresses civic participation and collective decisions. [Orgo](https://github.com/Rejean-McCormick/Orgo) manages operational work. [Public initiatives](https://initkoa.org/initiatives) describe separate proposals for governance and institutions. |
+| Education and cultural transmission | [Univers-Cité King Klown](https://uckk.org) and Ékole give learners and educators places to explore. [King Klown](https://kk.uckk.org) introduces the ecosystem through scenarios. [Public media](https://initkoa.org/play) and the [culture and literature map](#culture-literature--transmission) lead to narrative and artistic work. |
+| Energy and resilient infrastructure | [Infrastructure research](https://initkoa.org/infrastructures) and [Kristal Farms](https://initkoa.org/infrastructures/kristal-farms) examine local computing, energy and conditions for resilient infrastructure. |
+
+## Public sites · Sites publics
+
+| Site | What you can explore |
+|---|---|
+| [initkoa.org](https://initkoa.org) | The initiative, research, public proposals and the digital ecosystem. |
+| [konnaxion.com](https://konnaxion.com) | Civic coordination, participation and collective decision-making. |
+| [uckk.org](https://uckk.org) | Univers-Cité King Klown, the institutional entry point for learning. |
+| [kk.uckk.org](https://kk.uckk.org) | King Klown’s bilingual introduction to kOA through interactive scenarios and a capability catalogue. |
+| [ekole-quebec.uckk.org](https://ekole-quebec.uckk.org) | The Québec educational collection and its learning activities. |
+| [ekole-pastorale.uckk.org](https://ekole-pastorale.uckk.org) | The Ékole pastoral education collection and its resources. |
+
+## Audit public · Public audit
+
+| Résultats publics | Où regarder |
+|---|---|
+| Portail Audit et tableau des validations | [Portail kOA-Audit](https://rejean-mccormick.github.io/kOA-Audit/) · [Validations par application dans kOA Graph](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) |
+| Rapports d’audit publiés | [Dernier audit public](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/) · [Rapport daté du 22 décembre 2026](https://rejean-mccormick.github.io/kOA-Graph/audits/2026-12-22/) |
+| Tests et qualifications locales | [Résultats des tests publiés](https://rejean-mccormick.github.io/kOA-Graph/validations.html) |
+| Documents de référence | [Publications documentaires datées](https://rejean-mccormick.github.io/kOA-Graph/publications/) |
+
+**Evidence scope.** The audit reports and local test results cover the applications, revisions and checks described in each dated publication. The [kOA-Audit repository](https://github.com/Rejean-McCormick/kOA-Audit) documents how the public evidence is prepared.
 
 ## Explore the system
+
+**Atlas reviewed on 30 December 2026.** The C0 design defines **55 repository roles, 24 functional chains and 26 target interfaces**. Its local register records **101 declared roots, 98 selectable**. On the same date, GitHub listed **123 public repositories**, including this profile and three archives. The atlas links the other **122**. These figures describe the design, local register and public account respectively. [Dated update in French](reference-corpus/31-Actualisation-2026-12-30.md)
 
 | Start with | What you will find |
 |---|---|
 | **[kOA Graph — interactive map](https://rejean-mccormick.github.io/kOA-Graph/index.html#cartographie)** | Five focused pathways with systems, contracts, documents and dated evidence; French and English. |
-| **[Application directory](https://rejean-mccormick.github.io/kOA-Graph/index.html#apps)** · [Dated publications](https://rejean-mccormick.github.io/kOA-Graph/publications/) | Public engineering documentation and frozen observations. |
+| **[Application directory](https://rejean-mccormick.github.io/kOA-Graph/index.html#apps)** · [Public audit results](#audit-public--public-audit) | Application catalogue, validation dashboards and published reports. |
 | **[C0 final-system architecture](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/README.md)** · [55 owner roles](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/PORTFOLIO.md) | The intended architecture, responsibilities and ownership boundaries. |
 | **[24 functional chains](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/functional-chains/README.md)** · [26 boundaries](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/BOUNDARIES.md) | End-to-end journeys and owner-to-owner interfaces. |
-| **[Repository inventory](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/inventory/README.md)** · [Maturity and evidence](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/status/current.md) | Registry and scoped evidence; distinct from this public directory. |
-| **[initkoa.org](https://initkoa.org)** · [Konnaxion](https://konnaxion.com) · [UCKK](https://uckk.org) | Initiative, civic coordination and the Univers-Cité King Klown learning project. |
-| **[Koali Scenario Mosaic](https://koaliscenariomosaic.netlify.app/en/uses/)** · [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) | Explanatory scenarios and documentation. |
-| **[Reference corpus](reference-corpus/README.md)** | Conceptual and narrative reading map (October 2026), with a [23 December update](reference-corpus/30-Actualisation-2026-12-23.md); use current owner documentation for technical details. |
+| **[Repository navigator](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/guide/portfolio.md)** · [Maturity and evidence](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/status/current.md) | Find responsible repositories and distinguish target design, tests, qualification and operation. |
+| **[Koali Scenario Mosaic](https://mosaic.uckk.org/en/uses/)** · [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) | Usage scenarios and supporting documentation. |
+| **[Reference corpus](reference-corpus/README.md)** | The conceptual and narrative reading map, with its original sources and dated updates. |
+
+### AI and research
+
+**EN.** Use the [official profile](https://initkoa.org/about) to establish identity and the [C0 ecosystem guide](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/guide/README.md) to find the right source. The [C0 AI operations guide](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/ai/OPERATIONS.md) leads to owner instructions and verification. Cite the owner and the date and scope of the evidence for technical claims.
+
+**FR.** Pour situer un projet, partir du [guide de lecture](reference-corpus/Guide-de-lecture.md) et de la [carte des sources et des autorités](reference-corpus/23-Sources-et-autorite.md). Le [point d’entrée IA d’initkoa.org](https://initkoa.org/llms.txt) oriente vers les pages thématiques, les profils officiels et les sources du site.
 
 ## 1. The initiative: from understanding to collective action
 
@@ -239,9 +278,11 @@ These are additional public repositories, independent initiatives, research coll
 | Institutional learning | Univers-Cité King Klown public learning and civic initiative; distinct from Ekole and Kristal | [UCKK](https://github.com/Rejean-McCormick/UCKK) |
 | Christian encyclopedia | Independent relational encyclopedia, beginning with Christian heritage; distinct from UCKK, not a Kristal canonical authority | [Univers-Cite-Chretienne](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne) |
 | Catholic calendar | Standalone explicitly Catholic calendar project | [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) |
-| Workflow workshop | Offline role-handoff simulator 1.2.1, with 100 workflows, 14 workshops and 60 patterns; no effect authority | [kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) |
-| Navigation | Wormhole v2 local offline launcher and return-navigation prototype; no SSO, authorization or execution | [kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) |
-| Assembly design | Versioned design-time recipes for bounded compositions; draft 0.3, not a runtime or authority aggregator | [OrKestra](https://github.com/Rejean-McCormick/OrKestra) |
+| Workflow workshop | Offline Studio for rehearsal of role handoffs, decisions, interruptions and return paths. The December local profile includes the 500-journey Studio. | [kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) |
+| Navigation | Contextual navigation and return to a draft. The tested local Wormhole v2 profile embeds Studio 500 R2. Product owners enforce permissions and effects. | [kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) |
+| Assembly design | Versioned recipes for role and environment design. The local Windows launcher opens and returns from a Workflow Studio decision. | [OrKestra](https://github.com/Rejean-McCormick/OrKestra) |
+| World management | Local Universe and World packs, manifests, release inventories and comparisons across source, database and public routes. | [Kosmark](https://github.com/Rejean-McCormick/Kosmark) |
+| Workstation preparation | Reproducible development bootstrap with project manifests, lockfiles and verification. | [kOA-Dependency-Pack](https://github.com/Rejean-McCormick/kOA-Dependency-Pack) |
 | Professional governance | Framework and reference material for professional governance; not a delegated product authority | [Guild](https://github.com/Rejean-McCormick/Guild) |
 
 ### Knowledge extensions, reference collections & research tools
@@ -249,6 +290,7 @@ These are additional public repositories, independent initiatives, research coll
 | Area | Responsibility | Repositories |
 |---|---|---|
 | Recursive navigation | Proposed multilevel maps and strategic acquisition; derived, not canonical | [LattiK](https://github.com/Rejean-McCormick/LattiK) |
+| Kristal graph exploration | Local reader for authorized graph scopes, multilingual catalogues and documented relations. | [Konstallation-XKore](https://github.com/Rejean-McCormick/Konstallation-XKore) |
 | Portable reading | Knowledge-book distribution and consultation prototype | [BoKristal](https://github.com/Rejean-McCormick/BoKristal) |
 | Knowledge collections & standards | Collection identity (role unconfirmed), historical v10 standard and proposed thematic charter; use the Framework for current identity rules | [Kristal-Kollection](https://github.com/Rejean-McCormick/Kristal-Kollection) · [KristalV10](https://github.com/Rejean-McCormick/KristalV10) · [Kristal_Thematic_Charter](https://github.com/Rejean-McCormick/Kristal_Thematic_Charter) |
 | Source corpus | Independent Catholic source acquisition staging and thematic indexing for a media-library instance | [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) |
@@ -258,7 +300,7 @@ These are additional public repositories, independent initiatives, research coll
 | Knowledge presentation | Public identity; current product role not established by the observed inventory | [Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) |
 | Language tools | GF resource engineering and audit; external grammatical resources are not semantic authority | [Grammatical-Framework-audit](https://github.com/Rejean-McCormick/Grammatical-Framework-audit) · [Grammatical-Framework-Albanian](https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian) |
 | Diagnostic tools | Independent diagnostic framework and historical consolidated Kristal adaptation; inspect each target configuration | [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) · [LevelUpDiag-Kristal](https://github.com/Rejean-McCormick/LevelUpDiag-Kristal) |
-| Independent targeted diagnostics | Daat external-boundary checks, Konductor agent-work checks, and Klinik/Pathos engineering checks; no general qualification | [Daat_Diag](https://github.com/Rejean-McCormick/Daat_Diag) · [Konductor-Diag](https://github.com/Rejean-McCormick/Konductor-Diag) · [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag) |
+| Independent targeted diagnostics | Daat external-boundary checks, Konductor agent-work checks, diK lexical checks and Klinik/Pathos engineering checks. Each diagnostic reports its own scope. | [Daat_Diag](https://github.com/Rejean-McCormick/Daat_Diag) · [Konductor-Diag](https://github.com/Rejean-McCormick/Konductor-Diag) · [diK_Diag](https://github.com/Rejean-McCormick/diK_Diag) · [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag) |
 
 ### Research, civic institutions & infrastructure
 
@@ -275,7 +317,7 @@ These are additional public repositories, independent initiatives, research coll
 
 | Area | Responsibility | Repositories |
 |---|---|---|
-| King Klown | Narrative canon, cultural mobilisation and supporting wiki | [King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) · [HELLO-WORLD-Autopsie-d-un-Clown-Royal](https://github.com/Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal) · [Omni-Wiki-Rejean-King-Klown](https://github.com/Rejean-McCormick/Omni-Wiki-Rejean-King-Klown) |
+| King Klown | Narrative canon, cultural mobilisation, publications and an interactive introduction to kOA. | [King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) · [HELLO-WORLD-Autopsie-d-un-Clown-Royal](https://github.com/Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal) · [Omni-Wiki-Rejean-King-Klown](https://github.com/Rejean-McCormick/Omni-Wiki-Rejean-King-Klown) · [King Klown showcase source](https://github.com/Rejean-McCormick/king-klown-koa-site) |
 | Books & fiction | Civilizational coherence, Colin Row and Conclave des Sept writing and research | [Book-Civilizational-Coherence](https://github.com/Rejean-McCormick/Book-Civilizational-Coherence) · [Book-Colin-Row](https://github.com/Rejean-McCormick/Book-Colin-Row) · [Conclave_des_Sept](https://github.com/Rejean-McCormick/Conclave_des_Sept) |
 | Art | Conceptual artistic project exploring authorship, language and signature | [Profondeur_Dossier_Artistique](https://github.com/Rejean-McCormick/Profondeur_Dossier_Artistique) |
 
@@ -288,11 +330,12 @@ These are additional public repositories, independent initiatives, research coll
 
 ### Reading the current evidence
 
+- The [30 December local update](reference-corpus/31-Actualisation-2026-12-30.md) records Koali startup, scoped Kor and Akor checks, and the Wormhole, Workflow and OrKestra navigation rehearsals. C0 and each owner retain the technical evidence and acceptance gates.
 - Konnaxion/Orgo guard decision-execution and returned impact with replay/reconciliation boundaries; a delivery receipt is not a business outcome. Local engineering evidence does not prove public production.
 - Konductor 0.4.0.dev0 is a local durable-work candidate; the dated local test report records 87 passed and one real-sandbox test deselected. Full normative Q01–Q40 qualification is not established.
 - The normal Full Konstellation reader now follows the Manager ML6 register (127 Kristals, 45 repositories, six languages); this is distinct from the historical bounded C1 profile and does not imply publication or new semantic qualification.
 - OrKestra's staged 170-assignment campaign is a design and qualification plan, not 170 completed integrations. Native owner receipts remain necessary; no autonomous effect authority follows from a recipe.
-- For evidence scope and further owner references, read [the dated corpus update](reference-corpus/30-Actualisation-2026-12-23.md).
+- For the previous inventory and evidence baseline, read [the 23 December corpus update](reference-corpus/30-Actualisation-2026-12-23.md).
 
 ## 7. Independent supporting ecosystems
 
@@ -317,3 +360,65 @@ Other external standards, providers, corpora and open-source components are cite
 - **For your next update:** reconcile the current public repository list against the C0 baseline/additional and companion registries, then check owner responsibilities before changing arrows or classifications. Do not expose private checkout paths, private evidence or unpublished data here.
 
 > **The map connects authorities; it does not create them.**
+
+## Articles sur Medium
+
+Publications de Réjean McCormick, classées par date lorsque celle-ci est confirmée. Les titres sont dans leur langue de publication et les résumés sont en français. [Profil Medium](https://medium.com/@boatbuilder610) · [Flux des publications récentes](https://medium.com/feed/@boatbuilder610)
+
+### Août à décembre 2026
+
+- **29 décembre** · [The Human Potential Multiplier](https://medium.com/@boatbuilder610/the-human-potential-multiplier-d048973953f1) — À partir du savoir pratique d’une technicienne, l’article propose de relier les compétences dispersées et de conserver leurs résultats pour accroître la capacité d’agir ensemble.
+- **22 décembre** · [Governance Should Build Paths, Not Barriers](https://medium.com/@boatbuilder610/governance-should-build-paths-not-barriers-d88b20ab0ee3) — Une scène entre un danseur et un policier illustre comment des règles peuvent guider l’action et rendre une solution possible.
+- **9 décembre** · [When the Ultra-Rich No Longer Need Us](https://medium.com/@boatbuilder610/when-the-ultra-rich-no-longer-need-us-be25bf1e897c) — Un scénario prospectif examine les rapports de force qui pourraient naître si les robots et l’IA restaient la propriété d’une minorité.
+- **2 novembre** · [Competence Should Not Need a Costume](https://medium.com/@boatbuilder610/competence-should-not-need-a-costume-011fc3599cad) — Présente EkoH et Smart Vote comme moyens de rendre visibles des compétences que le prestige et les apparences peuvent masquer.
+- **31 octobre** · [Sovereignty Begins With the Freedom to Stop Depending on a Single Center](https://medium.com/@boatbuilder610/digital-sovereignty-no-single-center-controls-the-future-f6ab2e6b8cfd) — Défend la souveraineté numérique par des systèmes reproductibles, la garde locale des données et la possibilité de changer d’institution de confiance.
+- **25 octobre** · [AI Is Building Knowledge We Won’t Need to Generate Again](https://medium.com/@boatbuilder610/ai-is-building-knowledge-we-wont-need-to-generate-again-123822a753ad) — Propose de conserver les résultats validés dans Kristal pour les réutiliser et éviter de générer à répétition les mêmes connaissances.
+- **19 octobre** · [The Most Important Network Is Human](https://medium.com/@boatbuilder610/the-most-important-network-is-human-dfa445247cb2) — Présente kOA comme un moyen de reconnaître les savoirs dispersés et de faciliter la coopération humaine malgré les barrières linguistiques ou de connectivité.
+- **23 septembre** · [From the Printing Press to Meaning](https://medium.com/@boatbuilder610/from-the-printing-press-to-meaning-1838d385c43c) — Relie l’histoire de la presse à Baie-Comeau à l’idée d’un média qui publie aussi le savoir structuré sous ses textes.
+- **3 septembre** · [When Abuse Becomes a Virtue](https://medium.com/@boatbuilder610/when-power-becomes-abuse-why-we-still-celebrate-economic-domination-92631e5d6b6f) — Interroge l’admiration de réussites économiques fondées sur des rapports de pouvoir où certaines personnes peuvent difficilement refuser.
+- **22 août** · [La confession du Roi Clown](https://medium.com/@boatbuilder610/la-confession-du-roi-clown-3000ef49a31e) — Un essai personnel sur l’âme et l’empathie, qui distingue ses propositions métaphysiques de l’observation scientifique.
+- **7 août** · [Knowledge Peacebuilding: Building Peace Through Knowledge and Cooperation](https://medium.com/@boatbuilder610/knowledge-peacebuilding-building-peace-through-knowledge-and-cooperation-a05ee980d068) — Propose de renforcer la capacité d’agir et de coopérer par le savoir, la culture, la science et l’éducation comme moyens non violents de consolider la paix.
+
+### Mai et juin 2026
+
+- **18 juin** · [I Am Costume-Blind](https://medium.com/@boatbuilder610/i-am-costume-blind-a299b82834cb) — Un essai autobiographique sur les signes de statut et le crédit accordé aux apparences dans le travail et en politique.
+- **12 juin** · [Artificial Intelligences Need the World’s Manuals](https://medium.com/@boatbuilder610/artificial-intelligences-need-the-worlds-manuals-06e8b53dff3e) — Propose une bibliothèque distribuée de manuels structurés, complets et vérifiables pour donner aux IA accès au savoir pratique.
+- **10 juin** · [When Wealth Extraction Is Called Wealth Creation](https://medium.com/@boatbuilder610/when-wealth-extraction-is-called-wealth-creation-4d8d52d7c05c) — Examine comment des récits de mérite individuel attribuent à certains la valeur produite collectivement.
+- **9 juin** · [Konnaxion and Orgo: Starting from the Core](https://medium.com/@boatbuilder610/konnaxion-and-orgo-routing-knowledge-and-action-f6092dc0594d) — Retrace deux besoins à l’origine des projets : faire circuler les ressources entre enseignants et orienter les informations et responsabilités vers les bonnes personnes.
+- **5 juin** · [A Real Architecture Mistaken for a Utopia](https://medium.com/@boatbuilder610/a-real-architecture-mistaken-for-a-utopia-566a115668c8) — Présente les composantes de kOA et explique comment l’association de logiciels, de propositions et de récit peut masquer le travail déjà accompli.
+- **2 juin** · [Rethinking the University in an Age When Knowledge No Longer Belongs to the Temples](https://medium.com/@boatbuilder610/knowledge-has-left-the-temple-c2592e7ee8b2) — Distingue l’accès au savoir, la légitimité institutionnelle et les conditions d’accès aux diplômes et aux métiers.
+- **29 mai** · [Who Is King Klown?](https://medium.com/@boatbuilder610/king-klown-and-the-myth-that-builds-76017708cb92) — Explique le rôle du masque et du personnage dans la transmission d’idées et la séparation entre la création publique et la personne.
+- **19 mai** · [How Physics Reduced Ether to a Hypothesis, Then Declared That It Did Not Exist](https://medium.com/@boatbuilder610/how-physics-reduced-ether-to-a-hypothesis-then-declared-that-it-did-not-exist-97a49436e142) — Retrace plusieurs usages de la notion d’éther et interroge son passage d’un concept philosophique à une hypothèse physique.
+- **18 mai** · [The Human Being as a Prompted Creature: Against the Illusion of Free Will](https://medium.com/@boatbuilder610/the-human-being-as-a-prompted-creature-against-the-illusion-of-free-will-0c28635d3600) — Examine les influences sociales et personnelles qui orientent les choix que nous attribuons au seul libre arbitre.
+- **15 mai** · [Feeling the Other or Agitating the Self: The Difference Between Deep Empathy and Emotional Instability](https://medium.com/@boatbuilder610/feeling-the-other-or-agitating-the-self-the-difference-between-deep-empathy-and-emotional-4847153f9c44) — Distingue l’écoute de l’autre, la compréhension de son expérience et nos propres réactions émotionnelles.
+- **14 mai** · [The Sacrificial Pole](https://medium.com/@boatbuilder610/the-sacrificial-pole-e5cc8942fbf7) — Relit le sacrifice chrétien par analogie avec un métal sacrificiel qui se dégrade pour en protéger un autre.
+- **13 mai** · [The Democratic Illusion: The People Vote, Money Governs](https://medium.com/@boatbuilder610/the-democratic-illusion-the-people-vote-money-governs-1b56fec52e9d) — Soutient que le pouvoir d’influence de l’argent réduit la capacité du vote à orienter les décisions publiques.
+- **5 mai** · [Resilience and Efficiency: Designing Systems That Continue to Help When Conditions Change](https://medium.com/@boatbuilder610/resilience-and-efficiency-designing-systems-that-continue-to-help-when-conditions-change-a4f0829aaf2f) — Propose de concevoir la coordination pour que les informations et les responsabilités circulent encore lorsque les conditions se dégradent.
+- **5 mai** · [When Institutions Confuse Activity with Usefulness](https://medium.com/@boatbuilder610/when-institutions-confuse-activity-with-usefulness-6d3be6fc4a8b) — Évalue réunions, formations et cérémonies selon leurs effets concrets et les ressources collectives qu’elles mobilisent.
+- **4 mai** · [Reading the Bible as Fiction Doesn’t Diminish It](https://medium.com/@boatbuilder610/reading-the-bible-as-fiction-doesnt-diminish-it-4137c73eab4f) — Examine la portée morale des récits bibliques à travers la fiction, les miracles et la figure du héros.
+- **1er mai** · [Cartographer of Ideas: Thinking with AI as a Partner](https://medium.com/@boatbuilder610/cartographer-of-ideas-thinking-with-ai-as-a-partner-d362d695273a) — Présente l’IA comme partenaire pour comparer des hypothèses, relier des idées et structurer un raisonnement.
+
+### Novembre 2025 à avril 2026
+
+- **25 avril 2026** · [Patient records aren’t enough. Track diagnoses to improve care.](https://medium.com/@boatbuilder610/patient-records-arent-enough-track-diagnoses-to-improve-care-ec918cd397e7) — Propose un suivi des hypothèses diagnostiques et des résultats pour que les médecins puissent tirer des leçons de leurs décisions.
+- **21 avril 2026** · [The Society of Flows: wealth captured](https://medium.com/@boatbuilder610/the-society-of-flows-wealth-captured-b06c70d12db4) — Compare les flux d’argent et d’information et décrit le pouvoir que procure le contrôle de leurs points de passage.
+- **13 avril 2026** · [Education and Certification Should Not Be Monetized](https://medium.com/@boatbuilder610/education-and-certification-should-not-be-monetized-ea7b80f88ed4) — Défend l’accès au savoir et à la reconnaissance des compétences face au coût et aux obstacles des parcours de certification.
+- **10 avril 2026** · [Collective Intelligence Is Not About Giving Power to the “Smartest” — or Aggregating Every Opinion Indiscriminately](https://medium.com/@boatbuilder610/collective-intelligence-is-not-about-giving-power-to-the-smartest-or-aggregating-every-opinion-0c92b390bab2) — Propose d’articuler participation du public, expertise pertinente et responsabilité dans une décision collective.
+- **28 mars 2026** · [Joker Beats King](https://medium.com/@boatbuilder610/joker-beats-king-457d4b49f6ff) — Une fable sur le pouvoir oppose la liberté de mouvement du joker à la position hiérarchique du roi.
+- **20 mars 2026** · [Capitalism Needs a Counterweight](https://medium.com/@boatbuilder610/capitalism-needs-a-counterweight-cb23bacd9125) — Défend un contrepoids collectif pour élargir la distribution des bénéfices de l’activité économique.
+- **12 mars 2026** · [Metaphysics as a Future Science](https://medium.com/@boatbuilder610/metaphysics-as-a-future-science-65e5142ea169) — Avance l’hypothèse que de meilleurs outils d’étude du sens pourraient rendre certaines questions métaphysiques plus accessibles à l’enquête.
+- **6 mars 2026** · [Beyond the State: Media, Networks, Code, and the Fragmentation of Religious Power](https://medium.com/@boatbuilder610/beyond-the-state-media-networks-code-and-the-fragmentation-of-religious-power-ecd4117096ca) — Étudie les formes de pouvoir portées par les médias, les réseaux et le code, ainsi que la fragmentation du pouvoir religieux.
+- **6 mars 2026** · [War Is Not a Defect of Peoples. It Is a Defect of Governance.](https://medium.com/@boatbuilder610/war-is-not-a-defect-of-peoples-it-is-a-defect-of-governance-13e2f49c5037) — Ramène l’analyse des guerres aux choix de gouvernance et défend un renforcement des moyens diplomatiques.
+- **4 mars 2026** · [Why AI Is Contested: Errors, Job Loss, and the Capture of the Means of Production](https://medium.com/@boatbuilder610/why-ai-is-contested-errors-job-loss-and-the-capture-of-the-means-of-production-75aafcac0cd6) — Relie les erreurs de l’IA, l’automatisation du travail et la concentration du contrôle sur les outils et la valeur produite.
+- **4 mars 2026** · [Doc-First: Building Software with AI with Maximum Coherence](https://medium.com/@boatbuilder610/doc-first-building-software-with-ai-with-maximum-coherence-8b11ea12523d) — Préconise une référence documentaire stable, des tâches calibrées et un état du code vérifiable pour développer avec des assistants IA.
+- **17 février 2026** · [Kristal: the next infrastructure layer for reliable knowledge — and for developing knowledge](https://medium.com/@boatbuilder610/kristal-the-next-infrastructure-layer-for-reliable-knowledge-and-for-developing-knowledge-556f2926db51) — Présente Kristal comme infrastructure fédérée pour des artefacts de connaissance dotés d’une provenance et d’un parcours de validation.
+- **9 février 2026** · [A Rosetta Stone of Three Grammars: Sephiroth, π Theory, and the kOA Digital Ecosystem](https://medium.com/@boatbuilder610/a-rosetta-stone-of-three-grammars-sephiroth-%CF%80-theory-and-the-koa-digital-ecosystem-3def048d53e9) — Propose une lecture comparative de trois modèles d’organisation issus de traditions différentes.
+- **4 février 2026** · [Building with AI without building AI](https://medium.com/@boatbuilder610/building-with-ai-without-building-ai-49348a92c10b) — Distingue l’IA utilisée pour explorer et concevoir de l’exécution déterministe des systèmes ainsi conçus.
+- **3 février 2026** · [Gather to Liberate](https://medium.com/@boatbuilder610/gather-to-liberate-318d52448f11) — Relie le personnage de King Klown, la circulation des idées et l’ambition de kOA de rendre la coopération praticable.
+- **2 février 2026** · [SmartVote: a governance-grade “like” that surfaces the best work in Konnaxion](https://medium.com/@boatbuilder610/smartvote-a-governance-grade-like-that-surfaces-the-best-work-in-konnaxion-9110973383e4) — Présente un vote qui tient compte de la crédibilité dans le domaine pour aider à distinguer les contributions pertinentes.
+- **29 janvier 2026** · [What is the kOA Digital Ecosystem?](https://medium.com/@boatbuilder610/what-is-the-koa-digital-ecosystem-7e5055f0b33b) — Présente kOA comme un ensemble de systèmes civiques qui relient connaissances fiables, compréhension commune et capacité d’agir ensemble.
+- **28 janvier 2026** · [From the First Spoken Words to the Semantic Web](https://medium.com/@boatbuilder610/from-the-first-spoken-words-to-the-semantic-web-how-humanity-built-knowledge-networks-that-can-a36577c88f68) — Parcourt les réseaux de savoir de la parole au Web sémantique et examine la possibilité de relier le sens entre langues.
+- **28 janvier 2026** · [Sociotechnical Operating Systems: when collective intelligence becomes executable](https://medium.com/@boatbuilder610/sociotechnical-operating-systems-when-collective-intelligence-becomes-executable-d5d116a177e3) — Décrit les fonctions qui relient intelligence collective, coordination et exécution des décisions, de l’échelle locale à la coopération entre organismes.
+- **27 janvier 2026** · [Logos and Semantic Data: The Same Skeleton of Meaning](https://medium.com/@boatbuilder610/logos-and-semantic-data-the-same-skeleton-of-meaning-39f4a31404ac) — Rapproche le logos et les données sémantiques comme deux façons de rendre le sens intelligible et transmissible.
+- **25 janvier 2026** · [The Resonance Architect](https://medium.com/@boatbuilder610/the-resonance-architect-a5fdac93c1f1) — Décrit une démarche personnelle qui s’appuie sur les ressentis, les nuances et le discernement dans les relations.
+- **6 novembre 2025** · [PI THEORY: FROM A CIRCLE’S CUT TO A COSMIC SEQUENCE](https://medium.com/@boatbuilder610/pi-theory-from-a-circles-cut-to-a-cosmic-sequence-327e675296d0) — Propose une lecture symbolique de séquences de chiffres de π à partir de la découpe du cercle.

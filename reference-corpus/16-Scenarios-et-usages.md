@@ -54,7 +54,7 @@ Voir [Utilités et patterns de workflow](26-Utilites-et-workflows.md).
 
 ## Explorer
 
-- [Koali Scenario Mosaic](https://koaliscenariomosaic.netlify.app/en/uses/)
+- [Koali Scenario Mosaic](https://mosaic.uckk.org/en/uses/)
 - [Koali Scenario Mosaic — dépôt](https://github.com/Rejean-McCormick/Koali-Scenario-Mosaic)
 
 ## Observer les parcours dans le graphe

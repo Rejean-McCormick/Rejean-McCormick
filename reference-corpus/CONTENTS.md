@@ -4,6 +4,7 @@ The corpus is a stable map of the kOA initiative. It deliberately avoids freezin
 
 ## Orientation
 
+- [31 — Actualisation du 30 décembre 2026](31-Actualisation-2026-12-30.md)
 - [30 — Actualisation du 23 décembre 2026](30-Actualisation-2026-12-23.md)
 - [Reference Corpus home](README.md)
 - [Guide de lecture](Guide-de-lecture.md)
