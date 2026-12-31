@@ -19,6 +19,10 @@
 | Education and cultural transmission | [Univers-Cité King Klown](https://uckk.org) and Ékole give learners and educators places to explore. [King Klown](https://kk.uckk.org) introduces the ecosystem through scenarios. [Public media](https://initkoa.org/play) and the [culture and literature map](#culture-literature--transmission) lead to narrative and artistic work. |
 | Energy and resilient infrastructure | [Infrastructure research](https://initkoa.org/infrastructures) and [Kristal Farms](https://initkoa.org/infrastructures/kristal-farms) examine local computing, energy and conditions for resilient infrastructure. |
 
+**Practical language profile (31 December 2026).** The official profile covers 20 languages and 15 intents. The private GF → SemantiK → Spek replay passed 300 of 300 cases. Production activation is pending.
+
+**Profil linguistique pratique (31 décembre 2026).** Le profil officiel couvre 20 langues et 15 intentions. Le rejeu privé GF → SemantiK → Spek a validé 300 cas sur 300. L’activation en production reste en attente. [Official language scope · Périmètre linguistique officiel](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/2-Technical-Reference/40-integration/multilingual/languages.md)
+
 ## Public sites · Sites publics
 
 | Site | What you can explore |
